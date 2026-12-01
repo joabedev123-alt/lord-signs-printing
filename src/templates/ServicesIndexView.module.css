@@ -1,0 +1,64 @@
+.hero {
+  background:
+    radial-gradient(circle at 86% 18%, rgba(0, 139, 210, 0.24), transparent 46%),
+    var(--color-navy);
+  color: var(--color-text-on-dark);
+  padding-block: var(--space-16);
+}
+
+.heroInner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+  max-width: 760px;
+}
+
+.title {
+  font-size: clamp(2.4rem, 5.5vw, 3.8rem);
+  color: #ffffff;
+}
+
+.subtitle {
+  font-size: 1.08rem;
+  color: var(--color-text-on-dark-muted);
+  max-width: 62ch;
+}
+
+.heroActions {
+  margin-top: var(--space-2);
+}
+
+.catalogSection {
+  padding-block: var(--space-16);
+  background-color: var(--color-ice);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .grid > :nth-child(1),
+  .grid > :nth-child(2),
+  .grid > :nth-child(3) {
+    grid-column: span 2;
+  }
+
+  .grid > :nth-child(4),
+  .grid > :nth-child(5) {
+    grid-column: span 3;
+  }
+}

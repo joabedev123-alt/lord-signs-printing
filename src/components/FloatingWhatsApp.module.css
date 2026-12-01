@@ -1,0 +1,59 @@
+.floating {
+  position: fixed;
+  right: 0.9rem;
+  bottom: calc(0.9rem + env(safe-area-inset-bottom));
+  z-index: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-width: 52px;
+  min-height: 52px;
+  padding: 0 0.9rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-whatsapp-dark);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.94rem;
+  box-shadow: 0 12px 28px rgba(8, 21, 38, 0.28);
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  touch-action: manipulation;
+  transition:
+    transform var(--transition-fast),
+    background-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.floating i {
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.label {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .floating {
+    right: 1.5rem;
+    bottom: 1.5rem;
+    padding: 0 1.25rem;
+  }
+
+  .label {
+    display: inline;
+  }
+}
+
+.floating:hover {
+  background-color: #12803c;
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(8, 21, 38, 0.34);
+}
+
+.floating:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 3px #ffffff,
+    0 0 0 6px var(--color-navy);
+}

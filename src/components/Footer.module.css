@@ -1,0 +1,169 @@
+.footer {
+  background-color: var(--color-navy);
+  color: var(--color-text-on-dark);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-10);
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-12);
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 1.4fr 1fr 0.9fr 1.25fr;
+    gap: var(--space-8);
+  }
+}
+
+.brandColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.logoLink {
+  display: inline-flex;
+}
+
+.logo {
+  height: 58px;
+  width: auto;
+  object-fit: contain;
+}
+
+.tagline {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--color-lime);
+}
+
+.city {
+  font-size: 0.9rem;
+  color: var(--color-text-on-dark-muted);
+}
+
+.socialRow {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+.socialLink {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-navy-border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-on-dark);
+  transition:
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.socialLink:hover {
+  border-color: var(--color-lime);
+  color: var(--color-lime);
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.list,
+.contactList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.link {
+  color: var(--color-text-on-dark-muted);
+  font-size: 0.95rem;
+  transition: color var(--transition-fast);
+}
+
+.link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.95rem;
+  color: var(--color-text-on-dark-muted);
+}
+
+.contactItem i {
+  color: var(--color-blue);
+  margin-top: 0.18rem;
+  flex-shrink: 0;
+}
+
+.bottomBar {
+  border-top: 1px solid var(--color-navy-border);
+  padding-top: var(--space-5);
+  /* Extra bottom space on small screens so floating WhatsApp never overlaps footer credits */
+  padding-bottom: 5.25rem;
+}
+
+@media (min-width: 768px) {
+  .bottomBar {
+    padding-bottom: var(--space-6);
+  }
+}
+
+.bottomInner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  align-items: flex-start;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  color: var(--color-text-on-dark-muted);
+}
+
+@media (min-width: 768px) {
+  .bottomInner {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.copyright {
+  margin: 0;
+}
+
+.creditLink {
+  color: var(--color-text-on-dark);
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.creditLink:hover {
+  color: var(--color-lime);
+}

@@ -1,0 +1,437 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 66px;
+  gap: var(--space-2);
+}
+
+@media (min-width: 768px) {
+  .inner {
+    min-height: var(--header-height);
+    gap: var(--space-4);
+  }
+}
+
+.brandLink {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 1;
+  min-width: 0;
+  padding-block: 0.35rem;
+}
+
+.brandLogo {
+  width: auto;
+  height: 36px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+@media (min-width: 420px) {
+  .brandLogo {
+    height: 44px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .brandLogo {
+    height: 52px;
+  }
+}
+
+.desktopNav {
+  display: none;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+@media (min-width: 1024px) {
+  .desktopNav {
+    display: flex;
+  }
+}
+
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-graphite);
+  border-radius: var(--radius-sm);
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  transition:
+    color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.navLink:hover {
+  color: var(--color-blue-accessible);
+  background-color: var(--color-ice);
+}
+
+.navLinkActive {
+  color: var(--color-blue-accessible);
+}
+
+.dropdownWrapper {
+  position: relative;
+}
+
+.dropdownTrigger {
+  font-family: inherit;
+}
+
+.chevron {
+  font-size: 0.72rem;
+  transition: transform var(--transition-fast);
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.dropdownPanel {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 310px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  z-index: 1200;
+}
+
+.dropdownList {
+  padding: var(--space-2);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dropdownItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+}
+
+.dropdownItem:hover,
+.dropdownItemActive {
+  background-color: var(--color-ice);
+}
+
+.dropdownIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-navy);
+  color: var(--color-lime);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.dropdownText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dropdownTitle {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--color-navy);
+  line-height: 1.2;
+}
+
+.dropdownDesc {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.dropdownFooter {
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-ice);
+}
+
+.dropdownAllLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-blue-accessible);
+}
+
+.dropdownAllLink:hover {
+  color: var(--color-navy);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .actions {
+    gap: var(--space-3);
+  }
+}
+
+.desktopCta {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .desktopCta {
+    display: inline-flex;
+  }
+}
+
+.langSwitcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.2rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-ice);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.langOption {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 36px;
+  padding: 0.25rem 0.45rem;
+  border-radius: 4px;
+  color: var(--color-text-secondary);
+  touch-action: manipulation;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+@media (max-width: 379px) {
+  .langOption span {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .langOption {
+    padding: 0.25rem 0.55rem;
+  }
+}
+
+.langOption:hover {
+  color: var(--color-navy);
+  background-color: rgba(8, 21, 38, 0.06);
+}
+
+.langActive {
+  background-color: var(--color-navy);
+  color: #ffffff;
+}
+
+.langActive:hover {
+  background-color: var(--color-navy);
+  color: #ffffff;
+}
+
+.flagIcon {
+  display: inline-block;
+  flex-shrink: 0;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(8, 21, 38, 0.14);
+}
+
+.mobileToggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-navy);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+@media (min-width: 1024px) {
+  .mobileToggle {
+    display: none;
+  }
+}
+
+.mobileOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1500;
+  background-color: rgba(8, 21, 38, 0.58);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.mobileDrawer {
+  width: min(100vw, 370px);
+  height: 100dvh;
+  background-color: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-lg);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.mobileHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.mobileLogo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.mobileClose {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background: var(--color-ice);
+  color: var(--color-navy);
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+.mobileNav {
+  padding: var(--space-4) var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  flex: 1;
+}
+
+.mobileLink,
+.mobileAccordionTrigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem 0.5rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-navy);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--color-border);
+  cursor: pointer;
+  text-align: left;
+}
+
+.mobileLinkActive {
+  color: var(--color-blue-accessible);
+}
+
+.mobileAccordion {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobileSubmenu {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-2) 0 var(--space-3) var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+  gap: 2px;
+}
+
+.mobileSublink {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 44px;
+  padding: 0.55rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.mobileSublink:hover {
+  background-color: var(--color-ice);
+  color: var(--color-navy);
+}
+
+.mobileLangRow {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.mobileLangBtn {
+  flex: 1;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-text-secondary);
+}
+
+.mobileLangActive {
+  border-color: var(--color-navy);
+  background-color: var(--color-navy);
+  color: #ffffff;
+}
+
+.mobileFooter {
+  padding: var(--space-5);
+  padding-bottom: calc(var(--space-5) + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-ice);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}

@@ -1,0 +1,112 @@
+.card {
+  position: relative;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.card::before {
+  content: "";
+  display: block;
+  height: 4px;
+  width: 100%;
+  background-color: var(--color-blue);
+}
+
+.strip_pink::before {
+  background-color: var(--color-pink);
+}
+
+.strip_lime::before {
+  background-color: var(--color-lime);
+}
+
+.strip_yellow::before {
+  background-color: var(--color-yellow);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-border-strong);
+}
+
+.cardLink {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.visualWrap {
+  overflow: hidden;
+}
+
+.body {
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  flex: 1;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.iconCircle {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-ice);
+  border: 1px solid var(--color-border);
+  color: var(--color-navy);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: 1.55rem;
+  color: var(--color-navy);
+  letter-spacing: 0.01em;
+}
+
+.description {
+  font-size: 0.96rem;
+  color: var(--color-text-secondary);
+  line-height: 1.55;
+  flex: 1;
+}
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: var(--space-2);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-blue-accessible);
+}
+
+.card:hover .action {
+  color: var(--color-navy);
+}
+
+.action i {
+  transition: transform var(--transition-fast);
+}
+
+.card:hover .action i {
+  transform: translateX(4px);
+}

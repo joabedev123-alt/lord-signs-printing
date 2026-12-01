@@ -1,0 +1,173 @@
+.mediaFrame,
+.typoFrame {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--color-navy);
+}
+
+.cardFrame {
+  aspect-ratio: 16 / 10;
+}
+
+.heroFrame {
+  aspect-ratio: 16 / 11;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-navy-border);
+  box-shadow: var(--shadow-lg);
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.typoFrame {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.25rem 1.35rem;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(0, 139, 210, 0.28), transparent 52%),
+    radial-gradient(circle at 12% 92%, rgba(230, 0, 126, 0.22), transparent 50%),
+    var(--color-navy);
+}
+
+.accent_lime {
+  background:
+    radial-gradient(circle at 85% 18%, rgba(196, 240, 0, 0.24), transparent 52%),
+    radial-gradient(circle at 15% 88%, rgba(0, 139, 210, 0.22), transparent 50%),
+    var(--color-navy);
+}
+
+.accent_pink {
+  background:
+    radial-gradient(circle at 86% 20%, rgba(230, 0, 126, 0.32), transparent 52%),
+    radial-gradient(circle at 14% 88%, rgba(255, 212, 0, 0.16), transparent 50%),
+    var(--color-navy);
+}
+
+.accent_yellow {
+  background:
+    radial-gradient(circle at 86% 20%, rgba(255, 212, 0, 0.24), transparent 54%),
+    radial-gradient(circle at 16% 88%, rgba(0, 139, 210, 0.24), transparent 52%),
+    var(--color-navy);
+}
+
+.gridOverlay {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+}
+
+.topRow,
+.centerPiece,
+.bottomRow {
+  position: relative;
+  z-index: 1;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-text-on-dark-muted);
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background-color: rgba(8, 21, 38, 0.55);
+}
+
+.cmyDots {
+  display: inline-flex;
+  gap: 5px;
+}
+
+.dotC,
+.dotM,
+.dotY {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.dotC {
+  background-color: var(--color-blue);
+}
+
+.dotM {
+  background-color: var(--color-pink);
+}
+
+.dotY {
+  background-color: var(--color-yellow);
+}
+
+.centerPiece {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-block: auto;
+  padding-block: 0.75rem;
+}
+
+.iconBadge {
+  width: 54px;
+  height: 54px;
+  border-radius: var(--radius-md);
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: var(--color-lime);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.65rem;
+  flex-shrink: 0;
+}
+
+.heroFrame .iconBadge {
+  width: 68px;
+  height: 68px;
+  font-size: 2rem;
+}
+
+.displayTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  line-height: 0.98;
+  color: #ffffff;
+}
+
+.heroFrame .displayTitle {
+  font-size: clamp(2.15rem, 4vw, 3.1rem);
+}
+
+.bottomRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: rgba(203, 213, 225, 0.8);
+}

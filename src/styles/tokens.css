@@ -1,0 +1,69 @@
+:root {
+  /* Brand Palette */
+  --color-navy: #081526;
+  --color-navy-elevated: #0f223d;
+  --color-navy-border: rgba(255, 255, 255, 0.14);
+  --color-blue: #008bd2;
+  --color-blue-accessible: #006da6;
+  --color-pink: #e6007e;
+  --color-yellow: #ffd400;
+  --color-lime: #c4f000;
+  --color-lime-hover: #d3ff1a;
+  --color-ice: #f7f8fa;
+  --color-surface: #ffffff;
+  --color-surface-muted: #eef2f6;
+  --color-graphite: #111827;
+  --color-text-secondary: #374151;
+  --color-text-muted: #4b5563;
+  --color-text-on-dark: #f8fafc;
+  --color-text-on-dark-muted: #cbd5e1;
+  --color-border: #dce3ec;
+  --color-border-strong: #c2ccd9;
+  --color-error: #b91c1c;
+  --color-error-bg: #fef2f2;
+  --color-success: #166534;
+  --color-success-bg: #f0fdf4;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-dark: #169c49;
+
+  /* Typography */
+  --font-display: var(--font-barlow-condensed), "Arial Narrow", Arial, sans-serif;
+  --font-body: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Layout */
+  --container-max: 1220px;
+  --container-narrow: 880px;
+  --header-height: 78px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(8, 21, 38, 0.08);
+  --shadow-md: 0 10px 28px rgba(8, 21, 38, 0.09);
+  --shadow-lg: 0 20px 50px rgba(8, 21, 38, 0.16);
+  --shadow-focus: 0 0 0 3px rgba(0, 139, 210, 0.45);
+  --shadow-focus-dark: 0 0 0 3px rgba(196, 240, 0, 0.65);
+
+  /* Motion */
+  --transition-fast: 150ms ease;
+  --transition-base: 220ms ease;
+}
