@@ -30,3 +30,11 @@ next-env.d.ts
 
 # raw client media dumps (optimized copies live in /public/images/services and /portfolio)
 /public/images/flyer patricia/
+/public/images/business cards/
+/public/images/veicles/
+
+# keep large media out of the web bundle unless optimized and referenced
+/public/**/*.mp4
+/public/**/*.mov
+/public/**/*.MOV
+/public/**/*.MP4
