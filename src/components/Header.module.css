@@ -306,12 +306,14 @@
 .mobileDrawer {
   width: min(100vw, 370px);
   height: 100dvh;
+  max-height: 100dvh;
   background-color: var(--color-surface);
   display: flex;
   flex-direction: column;
   box-shadow: var(--shadow-lg);
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
+  padding-top: env(safe-area-inset-top);
 }
 
 .mobileHeader {

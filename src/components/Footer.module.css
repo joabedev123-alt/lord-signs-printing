@@ -6,9 +6,17 @@
 .grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: var(--space-10);
-  padding-top: var(--space-16);
-  padding-bottom: var(--space-12);
+  gap: var(--space-8);
+  padding-top: var(--space-12);
+  padding-bottom: var(--space-10);
+}
+
+@media (min-width: 768px) {
+  .grid {
+    gap: var(--space-10);
+    padding-top: var(--space-16);
+    padding-bottom: var(--space-12);
+  }
 }
 
 @media (min-width: 640px) {
@@ -195,16 +203,26 @@
 
 .carrierBadge {
   min-height: 42px;
-  min-width: 78px;
-  padding: 0.45rem 0.9rem;
+  min-width: 72px;
+  flex: 1 1 auto;
+  padding: 0.45rem 0.8rem;
   border-radius: var(--radius-sm);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.88rem;
+  font-size: 0.84rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+@media (min-width: 480px) {
+  .carrierBadge {
+    flex: 0 0 auto;
+    min-width: 78px;
+    padding: 0.45rem 0.9rem;
+    font-size: 0.88rem;
+  }
 }
 
 .carrier_ups {
@@ -226,7 +244,7 @@
   border-top: 1px solid var(--color-navy-border);
   padding-top: var(--space-5);
   /* Extra bottom space on small screens so floating WhatsApp never overlaps footer credits */
-  padding-bottom: 5.25rem;
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
 }
 
 @media (min-width: 768px) {

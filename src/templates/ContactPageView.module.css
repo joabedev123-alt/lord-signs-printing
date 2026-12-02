@@ -3,7 +3,13 @@
     radial-gradient(circle at 86% 18%, rgba(0, 139, 210, 0.24), transparent 46%),
     var(--color-navy);
   color: var(--color-text-on-dark);
-  padding-block: var(--space-16);
+  padding-block: var(--space-10);
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding-block: var(--space-16);
+  }
 }
 
 .heroInner {
@@ -15,18 +21,24 @@
 }
 
 .title {
-  font-size: clamp(2.4rem, 5.5vw, 3.8rem);
+  font-size: clamp(1.95rem, 7vw, 3.8rem);
   color: #ffffff;
 }
 
 .subtitle {
-  font-size: 1.08rem;
+  font-size: clamp(0.98rem, 3.4vw, 1.08rem);
   color: var(--color-text-on-dark-muted);
 }
 
 .mainSection {
-  padding-block: var(--space-16);
+  padding-block: var(--space-10);
   background-color: var(--color-ice);
+}
+
+@media (min-width: 768px) {
+  .mainSection {
+    padding-block: var(--space-16);
+  }
 }
 
 .grid {

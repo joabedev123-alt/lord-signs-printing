@@ -4,8 +4,15 @@
     radial-gradient(circle at 12% 88%, rgba(230, 0, 126, 0.18), transparent 44%),
     var(--color-navy);
   color: var(--color-text-on-dark);
-  padding-top: var(--space-10);
-  padding-bottom: var(--space-16);
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-12);
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding-top: var(--space-12);
+    padding-bottom: var(--space-16);
+  }
 }
 
 @media (min-width: 1024px) {
@@ -18,8 +25,14 @@
 .heroGrid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: var(--space-10);
+  gap: var(--space-8);
   align-items: center;
+}
+
+@media (min-width: 768px) {
+  .heroGrid {
+    gap: var(--space-10);
+  }
 }
 
 @media (min-width: 1024px) {
@@ -33,14 +46,21 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: var(--space-5);
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .heroContent {
+    gap: var(--space-5);
+  }
 }
 
 .heroTitle {
-  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  font-size: clamp(2.15rem, 8.2vw, 4.4rem);
   color: #ffffff;
   letter-spacing: -0.015em;
   line-height: 1.02;
+  max-width: 14ch;
 }
 
 .heroLead {
@@ -118,11 +138,20 @@
 }
 
 .visualBadge {
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--color-lime);
+  line-height: 1.3;
+  max-width: 70%;
+}
+
+@media (min-width: 480px) {
+  .visualBadge {
+    font-size: 0.78rem;
+    max-width: none;
+  }
 }
 
 .cmyTrack {

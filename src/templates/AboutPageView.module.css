@@ -3,7 +3,13 @@
     radial-gradient(circle at 86% 18%, rgba(0, 139, 210, 0.24), transparent 46%),
     var(--color-navy);
   color: var(--color-text-on-dark);
-  padding-block: var(--space-16);
+  padding-block: var(--space-10);
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding-block: var(--space-16);
+  }
 }
 
 .heroInner {
@@ -15,12 +21,12 @@
 }
 
 .title {
-  font-size: clamp(2.4rem, 5.5vw, 3.8rem);
+  font-size: clamp(1.95rem, 7vw, 3.8rem);
   color: #ffffff;
 }
 
 .lead {
-  font-size: clamp(1.06rem, 1.8vw, 1.22rem);
+  font-size: clamp(1rem, 3.6vw, 1.22rem);
   color: var(--color-text-on-dark-muted);
   line-height: 1.65;
 }
@@ -30,11 +36,24 @@
   flex-wrap: wrap;
   gap: var(--space-3);
   margin-top: var(--space-2);
+  width: 100%;
+}
+
+@media (max-width: 480px) {
+  .heroActions a {
+    flex: 1 1 100%;
+  }
 }
 
 .storySection {
-  padding-block: var(--space-16);
+  padding-block: var(--space-10);
   background-color: var(--color-ice);
+}
+
+@media (min-width: 768px) {
+  .storySection {
+    padding-block: var(--space-16);
+  }
 }
 
 .storyGrid {
