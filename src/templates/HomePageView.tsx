@@ -88,16 +88,16 @@ export function HomePageView({ locale }: HomePageViewProps) {
               </div>
               <div className={styles.visualFooter}>
                 <span className={styles.visualChip}>
-                  <i className="bi bi-printer" aria-hidden="true" />
+                  <i className={`bi ${SERVICES[0].icon}`} aria-hidden="true" />
                   <span>{SERVICES[0].content[locale].name}</span>
                 </span>
                 <span className={styles.visualChip}>
-                  <i className="bi bi-signpost" aria-hidden="true" />
+                  <i className={`bi ${SERVICES[1].icon}`} aria-hidden="true" />
                   <span>{SERVICES[1].content[locale].name}</span>
                 </span>
                 <span className={styles.visualChip}>
-                  <i className="bi bi-truck" aria-hidden="true" />
-                  <span>{SERVICES[3].content[locale].name}</span>
+                  <i className={`bi ${SERVICES[4].icon}`} aria-hidden="true" />
+                  <span>{SERVICES[4].content[locale].name}</span>
                 </span>
               </div>
             </div>

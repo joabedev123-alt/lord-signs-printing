@@ -23,7 +23,7 @@ export const esDictionary: Dictionary = {
     eyebrow: "Newark, New Jersey",
     headline: "Tu Imprenta de Confianza en Newark, NJ",
     subheadline:
-      "Da vida a tus ideas con impresión profesional, letreros personalizados, ropa con tu marca, rotulación vehicular y diseño gráfico.",
+      "Da vida a tus ideas con impresión profesional, copia e impresión rápida, letreros personalizados, ropa con tu marca, rotulación vehicular y diseño gráfico.",
     primaryCta: "Solicitar Cotización",
     secondaryCta: "Explorar Servicios",
     promoLabel: "Flyer Oficial",
@@ -36,7 +36,7 @@ export const esDictionary: Dictionary = {
     servicesEyebrow: "Nuestros Servicios",
     servicesTitle: "¿Qué Podemos Crear para Ti?",
     servicesSubtitle:
-      "Cinco categorías principales para ayudar a negocios, equipos y personas a destacar en Newark.",
+      "Seis categorías principales para ayudar a negocios, equipos y personas a destacar en Newark.",
     exploreService: "Ver Detalles",
     workEyebrow: "Trabajos Destacados",
     workTitle: "Mira lo Que Hemos Hecho",
@@ -56,7 +56,7 @@ export const esDictionary: Dictionary = {
         number: "01",
         title: "Elige un Servicio",
         description:
-          "Selecciona impresión, letreros, ropa personalizada, rotulación vehicular o diseño gráfico.",
+          "Selecciona impresión, copia e impresión rápida, letreros, ropa personalizada, rotulación vehicular o diseño gráfico.",
       },
       {
         number: "02",
@@ -80,9 +80,9 @@ export const esDictionary: Dictionary = {
   },
   servicesPage: {
     eyebrow: "Catálogo de Servicios",
-    title: "Impresión, Letreros, Ropa, Rotulación Vehicular y Diseño",
+    title: "Impresión, Copia Rápida, Letreros, Ropa, Vehículos y Diseño",
     subtitle:
-      "Explora nuestras cinco categorías. Cada página indica qué detalles compartir para preparar una cotización precisa.",
+      "Explora nuestras seis categorías. Cada página indica qué detalles compartir para preparar una cotización precisa.",
     cardAction: "Explorar Servicio",
     quoteAction: "Solicitar Cotización",
     seoTitle: "Servicios | Lord Signs & Printing en Newark, NJ",
@@ -123,10 +123,13 @@ export const esDictionary: Dictionary = {
   aboutPage: {
     eyebrow: "Nosotros",
     title: "Acerca de Lord Signs & Printing",
-    lead: "Lord Signs & Printing es una imprenta en Newark, New Jersey. Ayudamos a negocios, equipos y personas a dar vida a sus ideas mediante impresión, letreros, ropa personalizada, rotulación vehicular y diseño gráfico.",
+    lead: "Nuestra imprenta está apasionada por brindar servicios excepcionales para cubrir todas tus necesidades.",
     whatWeDoTitle: "Qué Hacemos",
     whatWeDoBody:
-      "Desde materiales impresos y letreros comerciales hasta prendas con tu marca, rotulación vehicular y diseño gráfico, trabajamos directamente contigo para convertir tus ideas en piezas terminadas.",
+      "Ofrecemos una amplia gama de servicios de impresión; ya sea que necesites documentos, materiales de marketing personalizados o impresiones de gran formato, nuestro equipo tiene la experiencia para hacerlo. Estamos comprometidos a ofrecer soluciones que se alineen con tu estilo único.",
+    productsTitle: "Productos de Impresión Populares",
+    productsBody:
+      "Pregúntanos por flyers, tarjetas de presentación, contratos, brochures y más. Podemos confirmar la lista completa de productos para tu proyecto.",
     visitTitle: "Visita o Contacta Nuestra Imprenta",
     visitSubtitle:
       "Visítanos en horario laboral o envíanos los detalles de tu proyecto por WhatsApp.",
@@ -134,11 +137,12 @@ export const esDictionary: Dictionary = {
     phoneLabel: "Teléfono",
     hoursLabel: "Horario",
     getDirections: "Cómo Llegar",
+    googleReviews: "Ver Nuestras Reseñas de Google",
     contactCta: "Solicitar una Cotización",
     flyerCaption: "Lord Signs & Printing — Su Imprenta de Confianza",
     seoTitle: "Nosotros | Lord Signs & Printing en Newark, NJ",
     seoDescription:
-      "Conoce Lord Signs & Printing, tu imprenta de confianza en Newark, NJ para impresión, letreros, ropa personalizada, rotulación vehicular y diseño gráfico.",
+      "Lord Signs & Printing en Newark, NJ ofrece servicios excepcionales de impresión para documentos, marketing, gran formato, letreros, ropa y más.",
   },
   contactPage: {
     eyebrow: "Contacto y Cotizaciones",
@@ -196,11 +200,15 @@ export const esDictionary: Dictionary = {
     servicesHeading: "Servicios",
     companyHeading: "Empresa",
     contactHeading: "Contacto",
+    shippingHeading: "Hacemos Envíos",
+    shippingBody:
+      "Enviamos tus pedidos con compañías de confianza para que tu trabajo llegue seguro.",
+    googleReviews: "Reseñas de Google",
     rights: "Todos los derechos reservados.",
   },
   seo: {
     homeTitle: "Lord Signs & Printing | Imprenta en Newark, NJ",
     homeDescription:
-      "Su Imprenta de Confianza en Newark, NJ. Impresión profesional, letreros, ropa personalizada, rotulación vehicular y diseño gráfico.",
+      "Su Imprenta de Confianza en Newark, NJ. Impresión profesional, copia e impresión rápida, letreros, ropa personalizada, rotulación vehicular y diseño gráfico.",
   },
 };

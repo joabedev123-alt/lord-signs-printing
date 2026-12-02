@@ -2,6 +2,7 @@ import type { Locale } from "@/config/site";
 
 export const SERVICE_SLUGS = [
   "printing",
+  "fast-copy-print",
   "signs",
   "custom-apparel",
   "vehicle-graphics",
@@ -54,7 +55,7 @@ export const SERVICES: ServiceDefinition[] = [
     slug: "printing",
     icon: "bi-printer",
     accentColor: "blue",
-    relatedSlugs: ["graphic-design", "signs"],
+    relatedSlugs: ["fast-copy-print", "graphic-design", "signs"],
     cardImage: undefined,
     heroImage: undefined,
     galleryImages: [],
@@ -68,9 +69,9 @@ export const SERVICES: ServiceDefinition[] = [
           "Make a strong first impression with professionally printed materials for your business, event, or promotion. Tell us what you need printed and our team will help you move forward with a clear quote.",
         editorialTag: "Print Production",
         editorialHighlights: [
-          "Business materials",
-          "Event & promotional pieces",
-          "Print-ready or guided setup",
+          "Flyers, business cards & brochures",
+          "Contracts and business documents",
+          "Custom marketing materials",
         ],
         quoteChecklist: [
           "Type of printed piece you need",
@@ -98,9 +99,9 @@ export const SERVICES: ServiceDefinition[] = [
           "Causa una gran primera impresión con materiales impresos de alta calidad para tu negocio, evento o promoción. Cuéntanos qué necesitas imprimir y te ayudaremos con una cotización clara.",
         editorialTag: "Producción de Impresión",
         editorialHighlights: [
-          "Materiales comerciales",
-          "Piezas para eventos y promociones",
-          "Con arte listo o apoyo en diseño",
+          "Flyers, tarjetas y brochures",
+          "Contratos y documentos comerciales",
+          "Materiales de marketing personalizados",
         ],
         quoteChecklist: [
           "Tipo de material impreso que necesitas",
@@ -118,6 +119,110 @@ export const SERVICES: ServiceDefinition[] = [
         seoTitle: "Servicios de Impresión en Newark, NJ | Lord Signs & Printing",
         seoDescription:
           "Servicios profesionales de impresión en Newark, NJ para negocios, eventos y promociones. Solicita tu cotización en Lord Signs & Printing.",
+      },
+    },
+  },
+  {
+    slug: "fast-copy-print",
+    icon: "bi-files",
+    accentColor: "yellow",
+    relatedSlugs: ["printing", "graphic-design"],
+    cardImage: {
+      src: "/images/services/fast-copy-print/fast-copy-flyers.jpg",
+      alt: "Stacks of full-color restaurant flyers printed by Lord Signs & Printing",
+      width: 1400,
+      height: 1400,
+    },
+    heroImage: {
+      src: "/images/services/fast-copy-print/fast-copy-hero.jpg",
+      alt: "Assorted flyers, menus, and brochures produced with Fast Copy & Print services",
+      width: 1001,
+      height: 751,
+    },
+    galleryImages: [
+      {
+        src: "/images/services/fast-copy-print/fast-copy-gallery-1.jpg",
+        alt: "Color flyers and brochures for local Newark businesses",
+        width: 944,
+        height: 708,
+        caption: "Flyers and brochures for local businesses",
+      },
+      {
+        src: "/images/services/fast-copy-print/fast-copy-gallery-2.jpg",
+        alt: "Printed marketing materials including menus and service flyers",
+        width: 944,
+        height: 708,
+        caption: "Menus, marketing flyers, and business print materials",
+      },
+      {
+        src: "/images/services/fast-copy-print/fast-copy-flyers.jpg",
+        alt: "Bulk-printed flyers ready for distribution",
+        width: 1400,
+        height: 1400,
+        caption: "High-volume flyer printing",
+      },
+    ],
+    content: {
+      en: {
+        name: "Fast Copy & Print",
+        shortDescription:
+          "Quick copy and print services for apostilles, architectural plans, lamination, binding, and everyday documents.",
+        pageHeadline: "Fast Copy & Print Services in Newark, NJ",
+        intro:
+          "Need copies or finishing services today? We handle apostilles, architectural plan printing, lamination, binding, and high-volume document copies with clear turnaround options.",
+        editorialTag: "Copy & Finishing",
+        editorialHighlights: [
+          "Apostilles & official documents",
+          "Architectural plan printing",
+          "Lamination & binding",
+        ],
+        quoteChecklist: [
+          "Type of document or finishing service you need",
+          "Quantity and page count",
+          "Approximate size or format (letter, tabloid, plan size, etc.)",
+          "Whether you need lamination, binding, or both",
+          "Desired pickup or delivery date",
+        ],
+        quoteNote:
+          "Bring your files ready or visit our shop with physical originals. Mention rush needs so we can confirm availability.",
+        ctaTitle: "Need Copies or Finishing Done Fast?",
+        ctaDescription:
+          "Tell us what you need printed, copied, laminated, or bound and continue your quote on WhatsApp.",
+        ctaButton: "Request a Fast Copy Quote",
+        seoTitle: "Fast Copy & Print in Newark, NJ | Lord Signs & Printing",
+        seoDescription:
+          "Fast copy and print in Newark, NJ for apostilles, architectural plans, lamination, binding, and documents. Request a quote from Lord Signs & Printing.",
+      },
+      es: {
+        name: "Copia e Impresión Rápida",
+        shortDescription:
+          "Servicios rápidos de copia e impresión para apostillas, planos de arquitectura, plastificación, encuadernación y documentos.",
+        pageHeadline: "Copia e Impresión Rápida en Newark, NJ",
+        intro:
+          "¿Necesitas copias o acabados hoy? Realizamos apostillas, impresión de planos de arquitectura, plastificación, encuadernación y copias de documentos con opciones claras de entrega.",
+        editorialTag: "Copia y Acabados",
+        editorialHighlights: [
+          "Apostillas y documentos oficiales",
+          "Impresión de planos de arquitectura",
+          "Plastificación y encuadernación",
+        ],
+        quoteChecklist: [
+          "Tipo de documento o servicio de acabado que necesitas",
+          "Cantidad y número de páginas",
+          "Tamaño o formato aproximado",
+          "Si necesitas plastificación, encuadernación o ambas",
+          "Fecha deseada de retiro o entrega",
+        ],
+        quoteNote:
+          "Puedes traer tus archivos listos o visitarnos con originales físicos. Indica si es urgente para confirmar disponibilidad.",
+        ctaTitle: "¿Necesitas copias o acabados rápidos?",
+        ctaDescription:
+          "Cuéntanos qué necesitas copiar, imprimir, plastificar o encuadernar y continúa tu cotización por WhatsApp.",
+        ctaButton: "Solicitar Cotización de Copia Rápida",
+        seoTitle:
+          "Copia e Impresión Rápida en Newark, NJ | Lord Signs & Printing",
+        seoDescription:
+          "Copia e impresión rápida en Newark, NJ para apostillas, planos, plastificación, encuadernación y documentos. Cotiza con Lord Signs & Printing.",
       },
     },
   },
@@ -330,7 +435,7 @@ export const SERVICES: ServiceDefinition[] = [
     slug: "graphic-design",
     icon: "bi-vector-pen",
     accentColor: "blue",
-    relatedSlugs: ["printing", "signs", "custom-apparel"],
+    relatedSlugs: ["printing", "fast-copy-print", "signs", "custom-apparel"],
     cardImage: undefined,
     heroImage: undefined,
     galleryImages: [],

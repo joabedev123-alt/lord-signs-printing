@@ -27,20 +27,31 @@ export const SITE_CONFIG = {
     daysOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
   },
   tagline: {
-    en: "Full Printing Services for Less",
+    en: "Your Print Shop",
     es: "Su Imprenta de Confianza",
   },
   mapsDirectionsUrl:
     "https://www.google.com/maps/search/?api=1&query=124+Polk+St.%2C+Newark%2C+NJ",
+  googleReviewsUrl:
+    "https://www.google.com/search?q=Lord+Signs+%26+Printing&hl=en#lrd=0x89c2539a6de68c59:0xc0e2bc0cfff3c5d0,1,,,,",
   /**
-   * Add verified social URLs only when confirmed by the business.
+   * Verified social URLs for Lord Signs & Printing.
    * Empty entries are automatically hidden across the site.
    */
   socialLinks: {
-    instagram: "" as string,
-    facebook: "" as string,
-    linkedin: "" as string,
+    whatsapp: "https://wa.me/19735220019",
+    instagram: "https://www.instagram.com/lordprinting/",
+    facebook: "https://www.facebook.com/lordprintingonline",
+    youtube: "https://www.youtube.com/@LordPrinting",
   },
+  /**
+   * Shipping carriers displayed in the footer "We Ship" section.
+   */
+  shippingCarriers: [
+    { id: "ups", label: "UPS" },
+    { id: "fedex", label: "FedEx" },
+    { id: "usps", label: "USPS" },
+  ] as const,
   /**
    * Set NEXT_PUBLIC_SITE_URL in production (e.g. https://lordsignsandprinting.com)
    * to enable canonical URLs, Open Graph absolute URLs, and sitemap hostnames.
@@ -71,6 +82,12 @@ export function getActiveSocialLinks(): Array<{
 }> {
   const entries = [
     {
+      id: "whatsapp",
+      label: "WhatsApp",
+      href: SITE_CONFIG.socialLinks.whatsapp,
+      icon: "bi-whatsapp",
+    },
+    {
       id: "instagram",
       label: "Instagram",
       href: SITE_CONFIG.socialLinks.instagram,
@@ -83,10 +100,10 @@ export function getActiveSocialLinks(): Array<{
       icon: "bi-facebook",
     },
     {
-      id: "linkedin",
-      label: "LinkedIn",
-      href: SITE_CONFIG.socialLinks.linkedin,
-      icon: "bi-linkedin",
+      id: "youtube",
+      label: "YouTube",
+      href: SITE_CONFIG.socialLinks.youtube,
+      icon: "bi-youtube",
     },
   ];
   return entries.filter((item) => Boolean(item.href && item.href.trim()));

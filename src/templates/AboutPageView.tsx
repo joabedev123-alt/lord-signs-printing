@@ -51,6 +51,13 @@ export function AboutPageView({ locale }: AboutPageViewProps) {
             </h2>
             <p className={styles.bodyText}>{dict.aboutPage.whatWeDoBody}</p>
 
+            <div className={styles.productsBlock}>
+              <h3 className={styles.productsTitle}>
+                {dict.aboutPage.productsTitle}
+              </h3>
+              <p className={styles.bodyText}>{dict.aboutPage.productsBody}</p>
+            </div>
+
             <ul className={styles.serviceList}>
               {SERVICES.map((service) => (
                 <li key={service.slug}>
@@ -124,6 +131,15 @@ export function AboutPageView({ locale }: AboutPageViewProps) {
                 >
                   <i className="bi bi-geo-alt-fill" aria-hidden="true" />
                   <span>{dict.aboutPage.getDirections}</span>
+                </a>
+                <a
+                  href={SITE_CONFIG.googleReviewsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-secondary-light btn-sm"
+                >
+                  <i className="bi bi-star-fill" aria-hidden="true" />
+                  <span>{dict.aboutPage.googleReviews}</span>
                 </a>
                 <Link
                   href={getQuotePath(locale)}

@@ -36,9 +36,16 @@
 }
 
 .logo {
-  height: 58px;
+  height: 48px;
   width: auto;
+  max-width: 220px;
   object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  .logo {
+    height: 54px;
+  }
 }
 
 .tagline {
@@ -75,6 +82,21 @@
 .socialLink:hover {
   border-color: var(--color-lime);
   color: var(--color-lime);
+}
+
+.reviewsLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: var(--space-2);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-lime);
+}
+
+.reviewsLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .column {
@@ -122,6 +144,82 @@
   color: var(--color-blue);
   margin-top: 0.18rem;
   flex-shrink: 0;
+}
+
+.shippingBar {
+  border-top: 1px solid var(--color-navy-border);
+  padding-block: var(--space-6);
+  background-color: rgba(0, 0, 0, 0.18);
+}
+
+.shippingInner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+  .shippingInner {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.shippingCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  max-width: 460px;
+}
+
+.shippingHeading {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-lime);
+}
+
+.shippingBody {
+  font-size: 0.92rem;
+  color: var(--color-text-on-dark-muted);
+}
+
+.carrierList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.carrierBadge {
+  min-height: 42px;
+  min-width: 78px;
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.88rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.carrier_ups {
+  background-color: #351c15;
+  color: #ffb500;
+}
+
+.carrier_fedex {
+  background-color: #4d148c;
+  color: #ffffff;
+}
+
+.carrier_usps {
+  background-color: #004b87;
+  color: #ffffff;
 }
 
 .bottomBar {

@@ -237,19 +237,7 @@
 
 @media (min-width: 1024px) {
   .servicesGrid {
-    grid-template-columns: repeat(6, 1fr);
-  }
-
-  /* 3 cards on first row, 2 wider featured cards on second row for visual rhythm */
-  .servicesGrid > :nth-child(1),
-  .servicesGrid > :nth-child(2),
-  .servicesGrid > :nth-child(3) {
-    grid-column: span 2;
-  }
-
-  .servicesGrid > :nth-child(4),
-  .servicesGrid > :nth-child(5) {
-    grid-column: span 3;
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 

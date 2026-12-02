@@ -21,7 +21,7 @@ export const enDictionary = {
     eyebrow: "Newark, New Jersey",
     headline: "Your Local Print Shop in Newark, NJ",
     subheadline:
-      "Bring your ideas to life with professional printing, custom signs, branded apparel, vehicle graphics, and graphic design.",
+      "Bring your ideas to life with professional printing, fast copy & print, custom signs, branded apparel, vehicle graphics, and graphic design.",
     primaryCta: "Request a Quote",
     secondaryCta: "Explore Services",
     promoLabel: "Official Shop Flyer",
@@ -34,7 +34,7 @@ export const enDictionary = {
     servicesEyebrow: "Our Services",
     servicesTitle: "What Can We Create for You?",
     servicesSubtitle:
-      "Five core categories built to help businesses, teams, and individuals stand out in Newark and beyond.",
+      "Six core categories built to help businesses, teams, and individuals stand out in Newark and beyond.",
     exploreService: "Learn More",
     workEyebrow: "Featured Work",
     workTitle: "See What We’ve Made",
@@ -54,7 +54,7 @@ export const enDictionary = {
         number: "01",
         title: "Choose a Service",
         description:
-          "Pick from printing, custom signs, custom apparel, vehicle graphics, or graphic design.",
+          "Pick from printing, fast copy & print, custom signs, custom apparel, vehicle graphics, or graphic design.",
       },
       {
         number: "02",
@@ -78,9 +78,9 @@ export const enDictionary = {
   },
   servicesPage: {
     eyebrow: "Service Catalog",
-    title: "Printing, Signs, Apparel, Vehicle Graphics & Design",
+    title: "Printing, Fast Copy, Signs, Apparel, Vehicle Graphics & Design",
     subtitle:
-      "Explore our five core services. Each page explains what details to share so we can prepare an accurate quote.",
+      "Explore our six core services. Each page explains what details to share so we can prepare an accurate quote.",
     cardAction: "Explore Service",
     quoteAction: "Request a Quote",
     seoTitle: "Services | Lord Signs & Printing in Newark, NJ",
@@ -121,10 +121,13 @@ export const enDictionary = {
   aboutPage: {
     eyebrow: "About Us",
     title: "About Lord Signs & Printing",
-    lead: "Lord Signs & Printing is a print shop in Newark, New Jersey. We help businesses, teams, and individuals bring their ideas to life through printing, signs, custom apparel, vehicle graphics, and graphic design.",
+    lead: "Our printing company is passionate about providing outstanding services to meet all your needs.",
     whatWeDoTitle: "What We Do",
     whatWeDoBody:
-      "From everyday printed materials and custom business signage to branded apparel, vehicle graphics, and graphic design, we work directly with local customers to turn ideas into finished pieces.",
+      "We offer a comprehensive range of printing services; whether you need documents, customized marketing materials designed or large format prints produced, our team has the expertise to handle it all. We are committed to providing solutions that align with your unique style.",
+    productsTitle: "Popular Print Products",
+    productsBody:
+      "Ask us about flyers, business cards, contracts, brochures, and more. A full product list can be confirmed for your project.",
     visitTitle: "Visit or Contact Our Shop",
     visitSubtitle:
       "Stop by during business hours or send your project details anytime through WhatsApp.",
@@ -132,11 +135,12 @@ export const enDictionary = {
     phoneLabel: "Phone",
     hoursLabel: "Business Hours",
     getDirections: "Get Directions",
+    googleReviews: "Read Our Google Reviews",
     contactCta: "Contact Us for a Quote",
-    flyerCaption: "Lord Signs & Printing — Full Printing Services for Less",
+    flyerCaption: "Lord Signs & Printing — Your Print Shop",
     seoTitle: "About | Lord Signs & Printing in Newark, NJ",
     seoDescription:
-      "Learn about Lord Signs & Printing, a local print shop in Newark, NJ offering printing, signs, custom apparel, vehicle graphics, and graphic design.",
+      "Lord Signs & Printing in Newark, NJ offers outstanding printing services for documents, marketing materials, large format prints, signs, apparel, and more.",
   },
   contactPage: {
     eyebrow: "Contact & Quotes",
@@ -193,12 +197,16 @@ export const enDictionary = {
     servicesHeading: "Services",
     companyHeading: "Company",
     contactHeading: "Contact",
+    shippingHeading: "We Ship",
+    shippingBody:
+      "We ship your orders with trusted carriers so your finished work arrives safely.",
+    googleReviews: "Google Reviews",
     rights: "All rights reserved.",
   },
   seo: {
     homeTitle: "Lord Signs & Printing | Print Shop in Newark, NJ",
     homeDescription:
-      "Your local print shop in Newark, NJ. Full Printing Services for Less: professional printing, custom signs, custom apparel, vehicle graphics, and graphic design.",
+      "Your local print shop in Newark, NJ. Professional printing, fast copy & print, custom signs, custom apparel, vehicle graphics, and graphic design.",
   },
 } as const;
 
@@ -299,12 +307,15 @@ export type Dictionary = {
     lead: string;
     whatWeDoTitle: string;
     whatWeDoBody: string;
+    productsTitle: string;
+    productsBody: string;
     visitTitle: string;
     visitSubtitle: string;
     addressLabel: string;
     phoneLabel: string;
     hoursLabel: string;
     getDirections: string;
+    googleReviews: string;
     contactCta: string;
     flyerCaption: string;
     seoTitle: string;
@@ -357,6 +368,9 @@ export type Dictionary = {
     servicesHeading: string;
     companyHeading: string;
     contactHeading: string;
+    shippingHeading: string;
+    shippingBody: string;
+    googleReviews: string;
     rights: string;
   };
   seo: {

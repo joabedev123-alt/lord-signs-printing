@@ -26,3 +26,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.vercel
+
+# raw client media dumps (optimized copies live in /public/images/services and /portfolio)
+/public/images/flyer patricia/

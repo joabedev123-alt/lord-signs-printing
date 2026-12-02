@@ -118,6 +118,25 @@ export function ContactPageView({
                     </span>
                   </div>
                 </li>
+
+                <li className={styles.infoItem}>
+                  <span className={styles.infoIcon} aria-hidden="true">
+                    <i className="bi bi-star-fill" />
+                  </span>
+                  <div className={styles.infoText}>
+                    <span className={styles.infoLabel}>
+                      {dict.footer.googleReviews}
+                    </span>
+                    <a
+                      href={SITE_CONFIG.googleReviewsUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={styles.infoValueLink}
+                    >
+                      {dict.aboutPage.googleReviews}
+                    </a>
+                  </div>
+                </li>
               </ul>
             </div>
           </aside>

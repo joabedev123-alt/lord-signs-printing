@@ -35,8 +35,8 @@ export function Footer({ locale }: FooterProps) {
             <Image
               src="/images/brand/logo-footer.png"
               alt={SITE_CONFIG.businessName}
-              width={200}
-              height={68}
+              width={220}
+              height={54}
               className={styles.logo}
             />
           </Link>
@@ -59,6 +59,16 @@ export function Footer({ locale }: FooterProps) {
               ))}
             </div>
           )}
+
+          <a
+            href={SITE_CONFIG.googleReviewsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.reviewsLink}
+          >
+            <i className="bi bi-star-fill" aria-hidden="true" />
+            <span>{dict.footer.googleReviews}</span>
+          </a>
         </div>
 
         <div className={styles.column}>
@@ -157,6 +167,27 @@ export function Footer({ locale }: FooterProps) {
               <i className="bi bi-clock-fill" aria-hidden="true" />
               <span>{SITE_CONFIG.hours[locale]}</span>
             </li>
+          </ul>
+        </div>
+      </div>
+
+      <div className={styles.shippingBar}>
+        <div className={`container ${styles.shippingInner}`}>
+          <div className={styles.shippingCopy}>
+            <h2 className={styles.shippingHeading}>
+              {dict.footer.shippingHeading}
+            </h2>
+            <p className={styles.shippingBody}>{dict.footer.shippingBody}</p>
+          </div>
+          <ul className={styles.carrierList} aria-label={dict.footer.shippingHeading}>
+            {SITE_CONFIG.shippingCarriers.map((carrier) => (
+              <li
+                key={carrier.id}
+                className={`${styles.carrierBadge} ${styles[`carrier_${carrier.id}`]}`}
+              >
+                <span>{carrier.label}</span>
+              </li>
+            ))}
           </ul>
         </div>
       </div>

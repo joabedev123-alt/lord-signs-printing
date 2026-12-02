@@ -126,8 +126,8 @@ export function Header({ locale }: HeaderProps) {
           <Image
             src="/images/brand/logo-header.png"
             alt={SITE_CONFIG.businessName}
-            width={168}
-            height={57}
+            width={220}
+            height={54}
             priority
             className={styles.brandLogo}
           />
@@ -309,8 +309,8 @@ export function Header({ locale }: HeaderProps) {
               <Image
                 src="/images/brand/logo-header.png"
                 alt={SITE_CONFIG.businessName}
-                width={136}
-                height={46}
+                width={180}
+                height={44}
                 className={styles.mobileLogo}
               />
               <button
