@@ -56,9 +56,48 @@ export const SERVICES: ServiceDefinition[] = [
     icon: "bi-printer",
     accentColor: "blue",
     relatedSlugs: ["fast-copy-print", "graphic-design", "signs"],
-    cardImage: undefined,
-    heroImage: undefined,
-    galleryImages: [],
+    cardImage: {
+      src: "/images/services/printing/printing-card.jpg",
+      alt: "Custom business cards printed by Lord Signs & Printing",
+      width: 944,
+      height: 708,
+    },
+    heroImage: {
+      src: "/images/services/printing/printing-hero.jpg",
+      alt: "Professional business card printing samples",
+      width: 1400,
+      height: 1399,
+    },
+    galleryImages: [
+      {
+        src: "/images/services/printing/printing-gallery-2.jpg",
+        alt: "Matte black and white custom business cards",
+        width: 1400,
+        height: 1399,
+        caption: "Business cards for local service brands",
+      },
+      {
+        src: "/images/services/printing/printing-gallery-3.jpg",
+        alt: "Full-color business card designs",
+        width: 1400,
+        height: 1399,
+        caption: "Full-color business card printing",
+      },
+      {
+        src: "/images/services/printing/printing-gallery-5.jpg",
+        alt: "Printed marketing flyers for local businesses",
+        width: 1400,
+        height: 788,
+        caption: "Marketing flyers and promotional print",
+      },
+      {
+        src: "/images/services/printing/printing-gallery-7.jpg",
+        alt: "Stacks of café menu flyers ready for distribution",
+        width: 1400,
+        height: 1867,
+        caption: "Menu and flyer production",
+      },
+    ],
     content: {
       en: {
         name: "Printing",
@@ -161,6 +200,20 @@ export const SERVICES: ServiceDefinition[] = [
         height: 1400,
         caption: "High-volume flyer printing",
       },
+      {
+        src: "/images/services/fast-copy-print/fast-copy-gallery-3.jpg",
+        alt: "Printed flyer stacks for restaurant and service clients",
+        width: 1400,
+        height: 1400,
+        caption: "Quick-turn flyer production",
+      },
+      {
+        src: "/images/services/fast-copy-print/fast-copy-gallery-6.jpg",
+        alt: "Sports program flyers packaged for pickup",
+        width: 1400,
+        height: 1050,
+        caption: "Bulk copies ready for pickup",
+      },
     ],
     content: {
       en: {
@@ -231,9 +284,34 @@ export const SERVICES: ServiceDefinition[] = [
     icon: "bi-signpost",
     accentColor: "lime",
     relatedSlugs: ["vehicle-graphics", "graphic-design"],
-    cardImage: undefined,
-    heroImage: undefined,
-    galleryImages: [],
+    cardImage: {
+      src: "/images/services/signs/signs-card.jpg",
+      alt: "Custom business signs and A-frame signage",
+      width: 1152,
+      height: 720,
+    },
+    heroImage: {
+      src: "/images/services/signs/signs-hero.jpg",
+      alt: "Custom indoor and outdoor signs produced for local businesses",
+      width: 1280,
+      height: 720,
+    },
+    galleryImages: [
+      {
+        src: "/images/services/signs/signs-gallery-1.jpg",
+        alt: "Outdoor A-frame sidewalk sign with custom graphics",
+        width: 1152,
+        height: 864,
+        caption: "Sidewalk and storefront signage",
+      },
+      {
+        src: "/images/services/signs/signs-gallery-2.jpg",
+        alt: "Assorted custom signage pieces on a print-shop table",
+        width: 1024,
+        height: 627,
+        caption: "Indoor and outdoor sign options",
+      },
+    ],
     content: {
       en: {
         name: "Signs",
@@ -300,9 +378,34 @@ export const SERVICES: ServiceDefinition[] = [
     icon: "bi-tag",
     accentColor: "pink",
     relatedSlugs: ["graphic-design", "printing"],
-    cardImage: undefined,
-    heroImage: undefined,
-    galleryImages: [],
+    cardImage: {
+      src: "/images/services/custom-apparel/apparel-card.jpg",
+      alt: "Custom branded apparel including shirts and hoodies",
+      width: 1152,
+      height: 720,
+    },
+    heroImage: {
+      src: "/images/services/custom-apparel/apparel-hero.jpg",
+      alt: "Custom printed t-shirts, hoodie, and polo for business branding",
+      width: 1280,
+      height: 720,
+    },
+    galleryImages: [
+      {
+        src: "/images/services/custom-apparel/apparel-gallery-1.jpg",
+        alt: "Flat lay of custom printed shirts and caps",
+        width: 1152,
+        height: 864,
+        caption: "Shirts, caps, and team apparel",
+      },
+      {
+        src: "/images/services/custom-apparel/apparel-gallery-2.jpg",
+        alt: "Branded apparel arranged for a print-shop showcase",
+        width: 1024,
+        height: 627,
+        caption: "Apparel ready for business and events",
+      },
+    ],
     content: {
       en: {
         name: "Custom Apparel",
@@ -369,9 +472,48 @@ export const SERVICES: ServiceDefinition[] = [
     icon: "bi-truck",
     accentColor: "yellow",
     relatedSlugs: ["signs", "graphic-design"],
-    cardImage: undefined,
-    heroImage: undefined,
-    galleryImages: [],
+    cardImage: {
+      src: "/images/services/vehicle-graphics/vehicle-card.jpg",
+      alt: "Commercial van with custom vehicle graphics",
+      width: 1080,
+      height: 1080,
+    },
+    heroImage: {
+      src: "/images/services/vehicle-graphics/vehicle-hero.jpg",
+      alt: "White work van with professional vinyl lettering and branding",
+      width: 1400,
+      height: 1050,
+    },
+    galleryImages: [
+      {
+        src: "/images/services/vehicle-graphics/vehicle-gallery-1.jpg",
+        alt: "Vehicle wrap lettering on a commercial van",
+        width: 1400,
+        height: 787,
+        caption: "Commercial van lettering",
+      },
+      {
+        src: "/images/services/vehicle-graphics/vehicle-gallery-4.jpg",
+        alt: "Branded service vehicle with custom graphics",
+        width: 1400,
+        height: 788,
+        caption: "Fleet and service vehicle branding",
+      },
+      {
+        src: "/images/services/vehicle-graphics/vehicle-gallery-5.jpg",
+        alt: "Close-up of custom vehicle graphic application",
+        width: 1400,
+        height: 1399,
+        caption: "Detail of vehicle graphic finishes",
+      },
+      {
+        src: "/images/services/vehicle-graphics/vehicle-gallery-6.jpg",
+        alt: "Completed vehicle graphics on a local business van",
+        width: 1400,
+        height: 1399,
+        caption: "Finished vehicle branding projects",
+      },
+    ],
     content: {
       en: {
         name: "Vehicle Graphics",
@@ -436,9 +578,34 @@ export const SERVICES: ServiceDefinition[] = [
     icon: "bi-vector-pen",
     accentColor: "blue",
     relatedSlugs: ["printing", "fast-copy-print", "signs", "custom-apparel"],
-    cardImage: undefined,
-    heroImage: undefined,
-    galleryImages: [],
+    cardImage: {
+      src: "/images/services/graphic-design/design-card.jpg",
+      alt: "Graphic design workspace with layout proofs and color swatches",
+      width: 1152,
+      height: 720,
+    },
+    heroImage: {
+      src: "/images/services/graphic-design/design-hero.jpg",
+      alt: "Design desk with monitor mockups, tablet, and print proofs",
+      width: 1280,
+      height: 720,
+    },
+    galleryImages: [
+      {
+        src: "/images/services/graphic-design/design-gallery-1.jpg",
+        alt: "Printed design proofs with CMYK swatches and stylus tablet",
+        width: 1152,
+        height: 864,
+        caption: "Artwork proofs and production-ready layouts",
+      },
+      {
+        src: "/images/services/graphic-design/design-gallery-2.jpg",
+        alt: "Graphic design materials prepared for print production",
+        width: 1024,
+        height: 627,
+        caption: "Design support for print, signs, and apparel",
+      },
+    ],
     content: {
       en: {
         name: "Graphic Design",
