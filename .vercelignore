@@ -1,7 +1,10 @@
 node_modules
 .next
+.vercel
 public/passta fotos completas
 public/passta fotos completas.rar
+public/fotos web
+public/fotos web.rar
 public/images/flyer patricia
 public/images/business cards
 public/images/veicles
@@ -10,3 +13,4 @@ scripts/__pycache__
 *.mov
 *.MOV
 *.MP4
+*.rar
