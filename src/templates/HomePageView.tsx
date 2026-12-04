@@ -7,7 +7,7 @@ import {
   getFeaturedPortfolioItems,
   hasPortfolioItems,
 } from "@/content/portfolio";
-import { getQuotePath, localizePath } from "@/lib/routes";
+import { getQuotePath, getServicePath, localizePath } from "@/lib/routes";
 import { ServiceCard } from "@/components/ServiceCard";
 import { FinalCta } from "@/components/FinalCta";
 import styles from "./HomePageView.module.css";
@@ -77,10 +77,10 @@ export function HomePageView({ locale }: HomePageViewProps) {
               </div>
               <div className={styles.flyerFrame}>
                 <Image
-                  src="/images/brand/lord-signs-flyer.png"
+                  src="/images/brand/lord-signs-flyer.jpg"
                   alt={dict.hero.promoAlt}
-                  width={1672}
-                  height={941}
+                  width={1600}
+                  height={1114}
                   priority
                   sizes="(max-width: 1024px) 100vw, 560px"
                   className={styles.flyerImage}
@@ -105,7 +105,49 @@ export function HomePageView({ locale }: HomePageViewProps) {
         </div>
       </section>
 
-      {/* 2. Service Categories */}
+      {/* 2. Spotlight: Magnet Signs & Truck Door Signs */}
+      <section
+        className={styles.spotlightSection}
+        aria-labelledby="spotlight-heading"
+      >
+        <div className={`container ${styles.spotlightInner}`}>
+          <div className={styles.spotlightCopy}>
+            <span className="eyebrow">{dict.home.spotlightEyebrow}</span>
+            <h2 id="spotlight-heading" className={styles.spotlightTitle}>
+              {dict.home.spotlightTitle}
+            </h2>
+            <p className={styles.spotlightBody}>{dict.home.spotlightBody}</p>
+            <div className={styles.spotlightActions}>
+              <Link
+                href={getQuotePath(locale, "vehicle-graphics")}
+                className="btn btn-primary"
+              >
+                <span>{dict.home.spotlightPrimary}</span>
+                <i className="bi bi-arrow-right" aria-hidden="true" />
+              </Link>
+              <Link
+                href={getServicePath(locale, "vehicle-graphics")}
+                className="btn btn-secondary-light"
+              >
+                {dict.home.spotlightSecondary}
+              </Link>
+            </div>
+          </div>
+          <div className={styles.spotlightVisual}>
+            <Image
+              src="/images/services/vehicle-graphics/vehicle-hero.jpg"
+              alt={dict.home.spotlightTitle}
+              width={1493}
+              height={1054}
+              loading="lazy"
+              sizes="(max-width: 900px) 100vw, 520px"
+              className={styles.spotlightImage}
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* 3. Service Categories */}
       <section
         className={styles.servicesSection}
         aria-labelledby="services-heading"
@@ -212,10 +254,10 @@ export function HomePageView({ locale }: HomePageViewProps) {
               </div>
               <div className={styles.workEditorialVisual}>
                 <Image
-                  src="/images/brand/lord-signs-flyer.png"
+                  src="/images/brand/lord-signs-flyer.jpg"
                   alt={dict.hero.promoAlt}
-                  width={1672}
-                  height={941}
+                  width={1600}
+                  height={1114}
                   loading="lazy"
                   sizes="(max-width: 900px) 100vw, 520px"
                   className={styles.workEditorialImg}

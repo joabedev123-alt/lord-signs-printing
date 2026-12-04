@@ -46,8 +46,8 @@ export function buildPageMetadata({
   }
 
   const ogImageUrl = siteUrl
-    ? `${siteUrl}/images/brand/lord-signs-flyer.png`
-    : "/images/brand/lord-signs-flyer.png";
+    ? `${siteUrl}/images/brand/lord-signs-flyer.jpg`
+    : "/images/brand/lord-signs-flyer.jpg";
 
   return {
     title,
@@ -107,7 +107,7 @@ export function buildLocalBusinessJsonLd() {
     ...(siteUrl
       ? {
           url: siteUrl,
-          image: `${siteUrl}/images/brand/lord-signs-flyer.png`,
+          image: `${siteUrl}/images/brand/lord-signs-flyer.jpg`,
           logo: `${siteUrl}/images/brand/logo-header.png`,
         }
       : {}),

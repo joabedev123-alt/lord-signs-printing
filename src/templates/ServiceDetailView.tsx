@@ -59,6 +59,17 @@ export function ServiceDetailView({ locale, service }: ServiceDetailViewProps) {
               </h1>
               <p className={styles.intro}>{content.intro}</p>
 
+              {content.featuredHighlights && content.featuredHighlights.length > 0 && (
+                <div className={styles.featuredRow} aria-label={dict.serviceDetail.featuredLabel}>
+                  {content.featuredHighlights.map((item) => (
+                    <span key={item} className={styles.featuredChip}>
+                      <i className="bi bi-star-fill" aria-hidden="true" />
+                      <span>{item}</span>
+                    </span>
+                  ))}
+                </div>
+              )}
+
               <ul className={styles.highlights}>
                 {content.editorialHighlights.map((item) => (
                   <li key={item} className={styles.highlightChip}>
@@ -144,6 +155,33 @@ export function ServiceDetailView({ locale, service }: ServiceDetailViewProps) {
                 </figure>
               ))}
             </div>
+          </div>
+        </section>
+      ) : null}
+
+      {content.productLines && content.productLines.length > 0 ? (
+        <section
+          className={styles.productsSection}
+          aria-labelledby="products-heading"
+        >
+          <div className="container">
+            <div className={styles.productsHeader}>
+              <span className="eyebrow">{dict.serviceDetail.productsEyebrow}</span>
+              <h2 id="products-heading" className={styles.sectionTitle}>
+                {dict.serviceDetail.productsTitle}
+              </h2>
+              <p className={styles.sectionSubtitle}>
+                {dict.serviceDetail.productsSubtitle}
+              </p>
+            </div>
+            <ul className={styles.productGrid}>
+              {content.productLines.map((item) => (
+                <li key={item} className={styles.productItem}>
+                  <i className="bi bi-dot" aria-hidden="true" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       ) : null}

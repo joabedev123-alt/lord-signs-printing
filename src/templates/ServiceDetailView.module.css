@@ -70,6 +70,31 @@
   max-width: 60ch;
 }
 
+.featuredRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.featuredChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, rgba(198, 255, 0, 0.22), rgba(0, 139, 210, 0.2));
+  border: 1px solid rgba(198, 255, 0, 0.45);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: #ffffff;
+}
+
+.featuredChip i {
+  color: var(--color-lime);
+  font-size: 0.85rem;
+}
+
 .highlights {
   display: flex;
   flex-wrap: wrap;
@@ -91,6 +116,63 @@
 
 .highlightChip i {
   color: var(--color-lime);
+}
+
+.productsSection {
+  padding-block: var(--space-10);
+  background-color: var(--color-surface);
+}
+
+@media (min-width: 768px) {
+  .productsSection {
+    padding-block: var(--space-14);
+  }
+}
+
+.productsHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-width: 720px;
+  margin-bottom: var(--space-6);
+}
+
+.productGrid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2);
+}
+
+@media (min-width: 640px) {
+  .productGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .productGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.productItem {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.75rem 0.9rem;
+  background-color: var(--color-ice);
+  border: 1px solid rgba(12, 35, 64, 0.08);
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+.productItem i {
+  color: var(--color-blue);
+  font-size: 1.4rem;
+  line-height: 1;
 }
 
 .heroActions {

@@ -81,10 +81,10 @@ export function AboutPageView({ locale }: AboutPageViewProps) {
           <div className={styles.visualColumn}>
             <figure className={styles.flyerCard}>
               <Image
-                src="/images/brand/lord-signs-flyer.png"
+                src="/images/brand/lord-signs-flyer.jpg"
                 alt={dict.hero.promoAlt}
-                width={1672}
-                height={941}
+                width={1600}
+                height={1114}
                 loading="lazy"
                 sizes="(max-width: 960px) 100vw, 540px"
                 className={styles.flyerImg}

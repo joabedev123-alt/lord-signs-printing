@@ -26,7 +26,7 @@ export const enDictionary = {
     secondaryCta: "Explore Services",
     promoLabel: "Official Shop Flyer",
     promoAlt:
-      "Lord Signs & Printing promotional flyer showcasing printing, signs, custom apparel, vehicle graphics, and graphic design in Newark, NJ",
+      "Custom printing showcase for Lord Signs & Printing with business cards, flyers, apparel, and branded products",
     hoursLabel: "Hours",
     locationLabel: "Location",
   },
@@ -35,6 +35,12 @@ export const enDictionary = {
     servicesTitle: "What Can We Create for You?",
     servicesSubtitle:
       "Six core categories built to help businesses, teams, and individuals stand out in Newark and beyond.",
+    spotlightEyebrow: "Vehicle Graphics Spotlight",
+    spotlightTitle: "Magnet Signs & Truck Door Signs",
+    spotlightBody:
+      "Need flexible branding or high-impact door lettering? We specialize in magnet signs and truck door signs that keep your business visible on the road.",
+    spotlightPrimary: "Get a Vehicle Graphics Quote",
+    spotlightSecondary: "See Vehicle Graphics",
     exploreService: "Learn More",
     workEyebrow: "Featured Work",
     workTitle: "See What We’ve Made",
@@ -92,9 +98,14 @@ export const enDictionary = {
     breadcrumbServices: "Services",
     requestQuoteCta: "Request a Quote",
     callUsCta: "Call",
+    featuredLabel: "Featured specialties",
     examplesTitle: "Built for Real-World Visibility",
     examplesSubtitle:
       "Every project is quoted around your goals, quantities, and timeline. Real project photos for this category will be showcased here as they are added.",
+    productsEyebrow: "What We Offer",
+    productsTitle: "Popular Products in This Category",
+    productsSubtitle:
+      "These are common requests we produce in-house. Ask about options beyond this list.",
     checklistEyebrow: "Quote Preparation",
     checklistTitle: "What to Include in Your Quote Request",
     checklistSubtitle:
@@ -244,6 +255,11 @@ export type Dictionary = {
     servicesEyebrow: string;
     servicesTitle: string;
     servicesSubtitle: string;
+    spotlightEyebrow: string;
+    spotlightTitle: string;
+    spotlightBody: string;
+    spotlightPrimary: string;
+    spotlightSecondary: string;
     exploreService: string;
     workEyebrow: string;
     workTitle: string;
@@ -280,8 +296,12 @@ export type Dictionary = {
     breadcrumbServices: string;
     requestQuoteCta: string;
     callUsCta: string;
+    featuredLabel: string;
     examplesTitle: string;
     examplesSubtitle: string;
+    productsEyebrow: string;
+    productsTitle: string;
+    productsSubtitle: string;
     checklistEyebrow: string;
     checklistTitle: string;
     checklistSubtitle: string;

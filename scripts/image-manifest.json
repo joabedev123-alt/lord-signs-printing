@@ -1,0 +1,614 @@
+{
+  "services": {
+    "printing": [
+      {
+        "src": "/images/services/printing/printing-card.jpg",
+        "width": 1448,
+        "height": 1086,
+        "file": "printing-card.jpg",
+        "from": "Close-up trio of business cards.png"
+      },
+      {
+        "src": "/images/services/printing/printing-hero.jpg",
+        "width": 1559,
+        "height": 1009,
+        "file": "printing-hero.jpg",
+        "from": "Print Shop Showcase on Oak Table.png"
+      },
+      {
+        "src": "/images/services/printing/printing-gallery-1.jpg",
+        "width": 1448,
+        "height": 1086,
+        "file": "printing-gallery-1.jpg",
+        "from": "Onsite Construction Corp Business Cards.png"
+      },
+      {
+        "src": "/images/services/printing/printing-gallery-2.jpg",
+        "width": 1448,
+        "height": 1086,
+        "file": "printing-gallery-2.jpg",
+        "from": "Smart Trimmer LLC cards on neutral desk.png"
+      },
+      {
+        "src": "/images/services/printing/printing-gallery-3.jpg",
+        "width": 1448,
+        "height": 1086,
+        "file": "printing-gallery-3.jpg",
+        "from": "Luminous Black-Gold Beauty Salon Cards.png"
+      },
+      {
+        "src": "/images/services/printing/printing-gallery-4.jpg",
+        "width": 1268,
+        "height": 1240,
+        "file": "printing-gallery-4.jpg",
+        "from": "Assorted printed flyers on tabletop.png"
+      },
+      {
+        "src": "/images/services/printing/printing-gallery-5.jpg",
+        "width": 1448,
+        "height": 1086,
+        "file": "printing-gallery-5.jpg",
+        "from": "Gary F. Gardner presentation folders.png"
+      },
+      {
+        "src": "/images/services/printing/printing-gallery-6.jpg",
+        "width": 1448,
+        "height": 1086,
+        "file": "printing-gallery-6.jpg",
+        "from": "Gold 12th Annual Gala Invitations.png"
+      },
+      {
+        "src": "/images/services/printing/printing-gallery-7.jpg",
+        "width": 1086,
+        "height": 1448,
+        "file": "printing-gallery-7.jpg",
+        "from": "Softbox-lit layered print pads.png"
+      }
+    ],
+    "fast-copy-print": [
+      {
+        "src": "/images/services/fast-copy-print/fast-copy-card.jpg",
+        "width": 1492,
+        "height": 1054,
+        "file": "fast-copy-card.jpg",
+        "from": "Fast printing and finishing showcase.png"
+      },
+      {
+        "src": "/images/services/fast-copy-print/fast-copy-hero.jpg",
+        "width": 1492,
+        "height": 1054,
+        "file": "fast-copy-hero.jpg",
+        "from": "Fast printing and finishing showcase.png"
+      },
+      {
+        "src": "/images/services/fast-copy-print/fast-copy-gallery-1.jpg",
+        "width": 1558,
+        "height": 1009,
+        "file": "fast-copy-gallery-1.jpg",
+        "from": "Bright Minimalist Print Studio Showcase (1).png"
+      },
+      {
+        "src": "/images/services/fast-copy-print/fast-copy-gallery-2.jpg",
+        "width": 1268,
+        "height": 1240,
+        "file": "fast-copy-gallery-2.jpg",
+        "from": "Assorted printed flyers on tabletop.png"
+      },
+      {
+        "src": "/images/services/fast-copy-print/fast-copy-gallery-3.jpg",
+        "width": 1448,
+        "height": 1086,
+        "file": "fast-copy-gallery-3.jpg",
+        "from": "Soft natural light refinement.png"
+      },
+      {
+        "src": "/images/services/fast-copy-print/fast-copy-gallery-4.jpg",
+        "width": 1448,
+        "height": 1086,
+        "file": "fast-copy-gallery-4.jpg",
+        "from": "Professionally lit INOAR print sample.png"
+      }
+    ],
+    "signs": [
+      {
+        "src": "/images/services/signs/signs-card.jpg",
+        "width": 1557,
+        "height": 1010,
+        "file": "signs-card.jpg",
+        "from": "Infinity Auto Collision Wall Signage (1).png"
+      },
+      {
+        "src": "/images/services/signs/signs-hero.jpg",
+        "width": 1557,
+        "height": 1010,
+        "file": "signs-hero.jpg",
+        "from": "Infinity Auto Collision Wall Signage (1).png"
+      },
+      {
+        "src": "/images/services/signs/signs-gallery-1.jpg",
+        "width": 1427,
+        "height": 1102,
+        "file": "signs-gallery-1.jpg",
+        "from": "Infinity Auto Collision storefront.png"
+      },
+      {
+        "src": "/images/services/signs/signs-gallery-2.jpg",
+        "width": 1448,
+        "height": 1086,
+        "file": "signs-gallery-2.jpg",
+        "from": "CCP Church Newark multilingual welcome fa\u00e7ade.png"
+      },
+      {
+        "src": "/images/services/signs/signs-gallery-3.jpg",
+        "width": 1600,
+        "height": 1200,
+        "file": "signs-gallery-3.jpg",
+        "from": "WhatsApp Image 2026-12-04 at 10.46.47 AM.jpeg"
+      },
+      {
+        "src": "/images/services/signs/signs-gallery-4.jpg",
+        "width": 1600,
+        "height": 1200,
+        "file": "signs-gallery-4.jpg",
+        "from": "WhatsApp Image 2026-12-04 at 10.46.46 AM.jpeg"
+      },
+      {
+        "src": "/images/services/signs/signs-gallery-5.jpg",
+        "width": 1198,
+        "height": 1600,
+        "file": "signs-gallery-5.jpg",
+        "from": "lord front 2.png"
+      }
+    ],
+    "custom-apparel": [
+      {
+        "src": "/images/services/custom-apparel/apparel-card.jpg",
+        "width": 1492,
+        "height": 1054,
+        "file": "apparel-card.jpg",
+        "from": "Three branded beanies on a flyer.png"
+      },
+      {
+        "src": "/images/services/custom-apparel/apparel-hero.jpg",
+        "width": 1492,
+        "height": 1054,
+        "file": "apparel-hero.jpg",
+        "from": "Three branded beanies on a flyer.png"
+      },
+      {
+        "src": "/images/services/custom-apparel/apparel-gallery-1.jpg",
+        "width": 1492,
+        "height": 1054,
+        "file": "apparel-gallery-1.jpg",
+        "from": "Lord Printing merchandise showcase.png"
+      },
+      {
+        "src": "/images/services/custom-apparel/apparel-gallery-2.jpg",
+        "width": 1492,
+        "height": 1054,
+        "file": "apparel-gallery-2.jpg",
+        "from": "Three branded beanies on a flyer.png"
+      },
+      {
+        "src": "/images/services/custom-apparel/apparel-gallery-3.jpg",
+        "width": 1492,
+        "height": 1054,
+        "file": "apparel-gallery-3.jpg",
+        "from": "Lord Printing merchandise showcase.png"
+      }
+    ],
+    "vehicle-graphics": [
+      {
+        "src": "/images/services/vehicle-graphics/vehicle-card.jpg",
+        "width": 1493,
+        "height": 1054,
+        "file": "vehicle-card.jpg",
+        "from": "Vehicle Signs_ Five-Brand Showcase.png"
+      },
+      {
+        "src": "/images/services/vehicle-graphics/vehicle-hero.jpg",
+        "width": 1493,
+        "height": 1054,
+        "file": "vehicle-hero.jpg",
+        "from": "Vehicle Signs_ Five-Brand Showcase.png"
+      },
+      {
+        "src": "/images/services/vehicle-graphics/vehicle-gallery-1.jpg",
+        "width": 1493,
+        "height": 1054,
+        "file": "vehicle-gallery-1.jpg",
+        "from": "Five branded vehicles, dark studio backdrop.png"
+      },
+      {
+        "src": "/images/services/vehicle-graphics/vehicle-gallery-2.jpg",
+        "width": 1493,
+        "height": 1054,
+        "file": "vehicle-gallery-2.jpg",
+        "from": "Vehicle Signs_ Five-Brand Showcase.png"
+      },
+      {
+        "src": "/images/services/vehicle-graphics/vehicle-gallery-3.jpg",
+        "width": 1200,
+        "height": 1600,
+        "file": "vehicle-gallery-3.jpg",
+        "from": "Lord Front.JPEG"
+      },
+      {
+        "src": "/images/services/vehicle-graphics/vehicle-gallery-4.jpg",
+        "width": 1198,
+        "height": 1600,
+        "file": "vehicle-gallery-4.jpg",
+        "from": "lord front 2.png"
+      }
+    ],
+    "graphic-design": [
+      {
+        "src": "/images/services/graphic-design/design-card.jpg",
+        "width": 1448,
+        "height": 1086,
+        "file": "design-card.jpg",
+        "from": "Navy foil stationery on a microcement desk.png"
+      },
+      {
+        "src": "/images/services/graphic-design/design-hero.jpg",
+        "width": 1254,
+        "height": 1254,
+        "file": "design-hero.jpg",
+        "from": "Print portfolio with crisp paper textures-5.png"
+      },
+      {
+        "src": "/images/services/graphic-design/design-gallery-1.jpg",
+        "width": 1448,
+        "height": 1086,
+        "file": "design-gallery-1.jpg",
+        "from": "Print portfolio with crisp paper detail-2.png"
+      },
+      {
+        "src": "/images/services/graphic-design/design-gallery-2.jpg",
+        "width": 1465,
+        "height": 1073,
+        "file": "design-gallery-2.jpg",
+        "from": "Refined print portfolio photograph-3.png"
+      },
+      {
+        "src": "/images/services/graphic-design/design-gallery-3.jpg",
+        "width": 1254,
+        "height": 1254,
+        "file": "design-gallery-3.jpg",
+        "from": "Softly lit print portfolio photograph-4.png"
+      },
+      {
+        "src": "/images/services/graphic-design/design-gallery-4.jpg",
+        "width": 1448,
+        "height": 1086,
+        "file": "design-gallery-4.jpg",
+        "from": "Soft natural light refinement.png"
+      }
+    ]
+  },
+  "portfolio": [
+    {
+      "id": "work-01",
+      "file": "work-01.jpg",
+      "src": "/images/portfolio/work-01.jpg",
+      "width": 1440,
+      "height": 1440,
+      "serviceSlug": "printing",
+      "from": "016C4620-50A9-417E-BC46-3BA2B36ED80E.jpg",
+      "title": "016C4620 50A9 417E BC46 3BA2B36ED80E",
+      "featured": true
+    },
+    {
+      "id": "work-02",
+      "file": "work-02.jpg",
+      "src": "/images/portfolio/work-02.jpg",
+      "width": 1024,
+      "height": 768,
+      "serviceSlug": "printing",
+      "from": "0522b36b-f4f7-4568-b583-811f3362195d.jpg",
+      "title": "0522b36b f4f7 4568 b583 811f3362195d",
+      "featured": true
+    },
+    {
+      "id": "work-03",
+      "file": "work-03.jpg",
+      "src": "/images/portfolio/work-03.jpg",
+      "width": 1440,
+      "height": 1083,
+      "serviceSlug": "printing",
+      "from": "0AD234A1-A49B-4501-874F-1F7470672FBA.jpg",
+      "title": "0AD234A1 A49B 4501 874F 1F7470672FBA",
+      "featured": true
+    },
+    {
+      "id": "work-04",
+      "file": "work-04.jpg",
+      "src": "/images/portfolio/work-04.jpg",
+      "width": 1440,
+      "height": 1439,
+      "serviceSlug": "printing",
+      "from": "1912E079-BC9F-408D-85C2-70CCE6C8FE57.jpg",
+      "title": "1912E079 BC9F 408D 85C2 70CCE6C8FE57",
+      "featured": true
+    },
+    {
+      "id": "work-05",
+      "file": "work-05.jpg",
+      "src": "/images/portfolio/work-05.jpg",
+      "width": 1600,
+      "height": 900,
+      "serviceSlug": "printing",
+      "from": "33BA88B9-F77A-48F9-8A95-DB9BBC8D6AA0.jpg",
+      "title": "33BA88B9 F77A 48F9 8A95 DB9BBC8D6AA0",
+      "featured": true
+    },
+    {
+      "id": "work-06",
+      "file": "work-06.jpg",
+      "src": "/images/portfolio/work-06.jpg",
+      "width": 1200,
+      "height": 1600,
+      "serviceSlug": "printing",
+      "from": "44a119b1-2c50-4ba9-8bf9-10e5467fc1ab.jpg",
+      "title": "44a119b1 2c50 4ba9 8bf9 10e5467fc1ab",
+      "featured": true
+    },
+    {
+      "id": "work-07",
+      "file": "work-07.jpg",
+      "src": "/images/portfolio/work-07.jpg",
+      "width": 960,
+      "height": 960,
+      "serviceSlug": "printing",
+      "from": "7C55003F-4E26-410F-84A1-3232F6CB4D88.jpg",
+      "title": "7C55003F 4E26 410F 84A1 3232F6CB4D88",
+      "featured": true
+    },
+    {
+      "id": "work-08",
+      "file": "work-08.jpg",
+      "src": "/images/portfolio/work-08.jpg",
+      "width": 1268,
+      "height": 1240,
+      "serviceSlug": "printing",
+      "from": "Assorted printed flyers on tabletop.png",
+      "title": "Assorted printed flyers on tabletop",
+      "featured": true
+    },
+    {
+      "id": "work-09",
+      "file": "work-09.jpg",
+      "src": "/images/portfolio/work-09.jpg",
+      "width": 1600,
+      "height": 1200,
+      "serviceSlug": "printing",
+      "from": "b32954d7-29a5-4978-add6-13a19407c754.jpg",
+      "title": "b32954d7 29a5 4978 add6 13a19407c754",
+      "featured": false
+    },
+    {
+      "id": "work-10",
+      "file": "work-10.jpg",
+      "src": "/images/portfolio/work-10.jpg",
+      "width": 1448,
+      "height": 1086,
+      "serviceSlug": "signs",
+      "from": "CCP Church Newark multilingual welcome fa\u00e7ade.png",
+      "title": "CCP Church Newark multilingual welcome fa\u00e7ade",
+      "featured": false
+    },
+    {
+      "id": "work-11",
+      "file": "work-11.jpg",
+      "src": "/images/portfolio/work-11.jpg",
+      "width": 1448,
+      "height": 1086,
+      "serviceSlug": "printing",
+      "from": "Close-up trio of business cards.png",
+      "title": "Close up trio of business cards",
+      "featured": false
+    },
+    {
+      "id": "work-12",
+      "file": "work-12.jpg",
+      "src": "/images/portfolio/work-12.jpg",
+      "width": 1283,
+      "height": 1600,
+      "serviceSlug": "printing",
+      "from": "FFB31C51-354D-4C2F-A778-581ACFB3D629.jpg",
+      "title": "FFB31C51 354D 4C2F A778 581ACFB3D629",
+      "featured": false
+    },
+    {
+      "id": "work-13",
+      "file": "work-13.jpg",
+      "src": "/images/portfolio/work-13.jpg",
+      "width": 1448,
+      "height": 1086,
+      "serviceSlug": "printing",
+      "from": "Gary F. Gardner presentation folders.png",
+      "title": "Gary F. Gardner presentation folders",
+      "featured": false
+    },
+    {
+      "id": "work-14",
+      "file": "work-14.jpg",
+      "src": "/images/portfolio/work-14.jpg",
+      "width": 1448,
+      "height": 1086,
+      "serviceSlug": "printing",
+      "from": "Gold 12th Annual Gala Invitations.png",
+      "title": "Gold 12th Annual Gala Invitations",
+      "featured": false
+    },
+    {
+      "id": "work-15",
+      "file": "work-15.jpg",
+      "src": "/images/portfolio/work-15.jpg",
+      "width": 1200,
+      "height": 1600,
+      "serviceSlug": "printing",
+      "from": "IMG-9236.jpg",
+      "title": "Print Project 15",
+      "featured": false
+    },
+    {
+      "id": "work-16",
+      "file": "work-16.jpg",
+      "src": "/images/portfolio/work-16.jpg",
+      "width": 1200,
+      "height": 1600,
+      "serviceSlug": "printing",
+      "from": "IMG_0888.JPEG",
+      "title": "Print Project 16",
+      "featured": false
+    },
+    {
+      "id": "work-17",
+      "file": "work-17.jpg",
+      "src": "/images/portfolio/work-17.jpg",
+      "width": 1200,
+      "height": 1600,
+      "serviceSlug": "printing",
+      "from": "IMG_1306.JPEG",
+      "title": "Print Project 17",
+      "featured": false
+    },
+    {
+      "id": "work-18",
+      "file": "work-18.jpg",
+      "src": "/images/portfolio/work-18.jpg",
+      "width": 1600,
+      "height": 1200,
+      "serviceSlug": "printing",
+      "from": "IMG_1562.JPEG",
+      "title": "Print Project 18",
+      "featured": false
+    },
+    {
+      "id": "work-19",
+      "file": "work-19.jpg",
+      "src": "/images/portfolio/work-19.jpg",
+      "width": 1600,
+      "height": 1200,
+      "serviceSlug": "printing",
+      "from": "IMG_1687.JPEG",
+      "title": "Print Project 19",
+      "featured": false
+    },
+    {
+      "id": "work-20",
+      "file": "work-20.jpg",
+      "src": "/images/portfolio/work-20.jpg",
+      "width": 1600,
+      "height": 1200,
+      "serviceSlug": "printing",
+      "from": "IMG_1711.JPEG",
+      "title": "Print Project 20",
+      "featured": false
+    },
+    {
+      "id": "work-21",
+      "file": "work-21.jpg",
+      "src": "/images/portfolio/work-21.jpg",
+      "width": 1200,
+      "height": 1600,
+      "serviceSlug": "printing",
+      "from": "IMG_2071.JPEG",
+      "title": "Print Project 21",
+      "featured": false
+    },
+    {
+      "id": "work-22",
+      "file": "work-22.jpg",
+      "src": "/images/portfolio/work-22.jpg",
+      "width": 1600,
+      "height": 1200,
+      "serviceSlug": "printing",
+      "from": "IMG_2292.JPEG",
+      "title": "Print Project 22",
+      "featured": false
+    },
+    {
+      "id": "work-23",
+      "file": "work-23.jpg",
+      "src": "/images/portfolio/work-23.jpg",
+      "width": 1600,
+      "height": 1200,
+      "serviceSlug": "printing",
+      "from": "IMG_2296.JPEG",
+      "title": "Print Project 23",
+      "featured": false
+    },
+    {
+      "id": "work-24",
+      "file": "work-24.jpg",
+      "src": "/images/portfolio/work-24.jpg",
+      "width": 320,
+      "height": 240,
+      "serviceSlug": "printing",
+      "from": "IMG_2297.jpg",
+      "title": "Print Project 24",
+      "featured": false
+    },
+    {
+      "id": "work-25",
+      "file": "work-25.jpg",
+      "src": "/images/portfolio/work-25.jpg",
+      "width": 640,
+      "height": 480,
+      "serviceSlug": "printing",
+      "from": "IMG_2749.jpg",
+      "title": "Print Project 25",
+      "featured": false
+    },
+    {
+      "id": "work-26",
+      "file": "work-26.jpg",
+      "src": "/images/portfolio/work-26.jpg",
+      "width": 640,
+      "height": 480,
+      "serviceSlug": "printing",
+      "from": "IMG_2763.jpg",
+      "title": "Print Project 26",
+      "featured": false
+    },
+    {
+      "id": "work-27",
+      "file": "work-27.jpg",
+      "src": "/images/portfolio/work-27.jpg",
+      "width": 1600,
+      "height": 1200,
+      "serviceSlug": "printing",
+      "from": "IMG_2907.JPEG",
+      "title": "Print Project 27",
+      "featured": false
+    },
+    {
+      "id": "work-28",
+      "file": "work-28.jpg",
+      "src": "/images/portfolio/work-28.jpg",
+      "width": 1600,
+      "height": 1200,
+      "serviceSlug": "printing",
+      "from": "IMG_3120.JPEG",
+      "title": "Print Project 28",
+      "featured": false
+    }
+  ],
+  "brand": {
+    "brand/hero-showcase.jpg": {
+      "src": "/images/brand/hero-showcase.jpg",
+      "width": 1600,
+      "height": 1114,
+      "from": "FOTO INICAL.png"
+    },
+    "brand/lord-signs-flyer.jpg": {
+      "src": "/images/brand/lord-signs-flyer.jpg",
+      "width": 1600,
+      "height": 1114,
+      "from": "FOTO INICAL.png"
+    }
+  },
+  "missing": []
+}

@@ -32,6 +32,8 @@ next-env.d.ts
 /public/images/flyer patricia/
 /public/images/business cards/
 /public/images/veicles/
+/public/passta fotos completas/
+/public/passta fotos completas.rar
 
 # keep large media out of the web bundle unless optimized and referenced
 /public/**/*.mp4

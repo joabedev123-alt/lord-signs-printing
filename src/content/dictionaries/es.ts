@@ -28,7 +28,7 @@ export const esDictionary: Dictionary = {
     secondaryCta: "Explorar Servicios",
     promoLabel: "Flyer Oficial",
     promoAlt:
-      "Flyer promocional de Lord Signs & Printing con servicios de impresión, letreros, ropa personalizada, rotulación vehicular y diseño gráfico en Newark, NJ",
+      "Vitrina de impresión personalizada de Lord Signs & Printing con tarjetas, flyers, ropa y productos con marca",
     hoursLabel: "Horario",
     locationLabel: "Ubicación",
   },
@@ -37,6 +37,12 @@ export const esDictionary: Dictionary = {
     servicesTitle: "¿Qué Podemos Crear para Ti?",
     servicesSubtitle:
       "Seis categorías principales para ayudar a negocios, equipos y personas a destacar en Newark.",
+    spotlightEyebrow: "Destacado de Rotulación Vehicular",
+    spotlightTitle: "Magnet Signs y Truck Door Signs",
+    spotlightBody:
+      "¿Necesitas branding flexible o lettering de alto impacto en puertas? Especialistas en magnet signs y truck door signs para mantener tu negocio visible en la carretera.",
+    spotlightPrimary: "Cotizar Rotulación Vehicular",
+    spotlightSecondary: "Ver Rotulación Vehicular",
     exploreService: "Ver Detalles",
     workEyebrow: "Trabajos Destacados",
     workTitle: "Mira lo Que Hemos Hecho",
@@ -94,9 +100,14 @@ export const esDictionary: Dictionary = {
     breadcrumbServices: "Servicios",
     requestQuoteCta: "Solicitar Cotización",
     callUsCta: "Llamar",
+    featuredLabel: "Especialidades destacadas",
     examplesTitle: "Pensado para Destacar en el Mundo Real",
     examplesSubtitle:
       "Cada proyecto se cotiza según tus objetivos, cantidades y plazos. Las fotos reales de esta categoría se publicarán aquí conforme estén disponibles.",
+    productsEyebrow: "Qué Ofrecemos",
+    productsTitle: "Productos Populares en Esta Categoría",
+    productsSubtitle:
+      "Estas son solicitudes comunes que producimos en casa. Pregunta por opciones fuera de esta lista.",
     checklistEyebrow: "Preparación de Cotización",
     checklistTitle: "Qué Incluir en Tu Solicitud de Cotización",
     checklistSubtitle:

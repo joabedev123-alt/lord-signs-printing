@@ -20,360 +20,621 @@ export interface PortfolioItem {
   >;
 }
 
-/**
- * Real completed projects from client media folders.
- * Optimized copies live under `public/images/portfolio/`.
- */
+/** Optimized project photos from `passta fotos completas`. */
 export const PORTFOLIO_ITEMS: PortfolioItem[] = [
   {
-    id: "flyers-local-businesses",
-    serviceSlug: "fast-copy-print",
+    id: "work-01",
+    serviceSlug: "printing",
     featured: true,
     image: {
       src: "/images/portfolio/work-01.jpg",
-      width: 1400,
-      height: 788,
+      width: 1440,
+      height: 1440,
     },
     content: {
       en: {
-        title: "Business Flyers",
-        alt: "Printed flyers for café, accounting, and business loan clients",
-        caption: "Full-color flyers for local Newark-area businesses",
+        title: "Recent Project 01",
+        alt: "Recent Project 01 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
       },
       es: {
-        title: "Flyers Comerciales",
-        alt: "Flyers impresos para café, contabilidad y préstamos comerciales",
-        caption: "Flyers a todo color para negocios locales del área de Newark",
+        title: "Proyecto Reciente 01",
+        alt: "Proyecto Reciente 01 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
       },
     },
   },
   {
-    id: "restaurant-flyers-picnic",
+    id: "work-02",
+    serviceSlug: "printing",
+    featured: true,
+    image: {
+      src: "/images/portfolio/work-02.jpg",
+      width: 1024,
+      height: 768,
+    },
+    content: {
+      en: {
+        title: "Recent Project 02",
+        alt: "Recent Project 02 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Proyecto Reciente 02",
+        alt: "Proyecto Reciente 02 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-03",
     serviceSlug: "printing",
     featured: true,
     image: {
       src: "/images/portfolio/work-03.jpg",
-      width: 1400,
-      height: 1400,
+      width: 1440,
+      height: 1083,
     },
     content: {
       en: {
-        title: "Restaurant Flyer Printing",
-        alt: "Stack of Picnic Portuguese BBQ & Grill flyers",
-        caption: "High-volume restaurant flyer printing",
+        title: "Recent Project 03",
+        alt: "Recent Project 03 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
       },
       es: {
-        title: "Impresión de Flyers para Restaurante",
-        alt: "Pila de flyers de Picnic Portuguese BBQ & Grill",
-        caption: "Impresión de flyers de restaurante en alto volumen",
+        title: "Proyecto Reciente 03",
+        alt: "Proyecto Reciente 03 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
       },
     },
   },
   {
-    id: "business-cards-church",
+    id: "work-04",
     serviceSlug: "printing",
     featured: true,
     image: {
-      src: "/images/portfolio/bc-01.jpg",
-      width: 944,
-      height: 708,
+      src: "/images/portfolio/work-04.jpg",
+      width: 1440,
+      height: 1439,
     },
     content: {
       en: {
-        title: "Custom Business Cards",
-        alt: "Custom printed business cards with textured and smooth finishes",
-        caption: "Business cards with custom layouts and finishes",
+        title: "Recent Project 04",
+        alt: "Recent Project 04 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
       },
       es: {
-        title: "Tarjetas de Presentación",
-        alt: "Tarjetas de presentación personalizadas con acabados texturizados",
-        caption: "Tarjetas con layouts y acabados personalizados",
+        title: "Proyecto Reciente 04",
+        alt: "Proyecto Reciente 04 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
       },
     },
   },
   {
-    id: "business-cards-truck-repair",
+    id: "work-05",
     serviceSlug: "printing",
     featured: true,
     image: {
-      src: "/images/portfolio/bc-02.jpg",
-      width: 1400,
-      height: 1399,
+      src: "/images/portfolio/work-05.jpg",
+      width: 1600,
+      height: 900,
     },
     content: {
       en: {
-        title: "Service Brand Business Cards",
-        alt: "Matte black and white business cards for Alex Truck Repair",
-        caption: "Premium business cards for service brands",
+        title: "Recent Project 05",
+        alt: "Recent Project 05 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
       },
       es: {
-        title: "Tarjetas para Marcas de Servicio",
-        alt: "Tarjetas mate negras y blancas para Alex Truck Repair",
-        caption: "Tarjetas premium para marcas de servicio",
+        title: "Proyecto Reciente 05",
+        alt: "Proyecto Reciente 05 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
       },
     },
   },
   {
-    id: "cafe-menu-flyers",
-    serviceSlug: "fast-copy-print",
-    featured: false,
+    id: "work-06",
+    serviceSlug: "printing",
+    featured: true,
+    image: {
+      src: "/images/portfolio/work-06.jpg",
+      width: 1200,
+      height: 1600,
+    },
+    content: {
+      en: {
+        title: "Recent Project 06",
+        alt: "Recent Project 06 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Proyecto Reciente 06",
+        alt: "Proyecto Reciente 06 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-07",
+    serviceSlug: "printing",
+    featured: true,
     image: {
       src: "/images/portfolio/work-07.jpg",
-      width: 1400,
-      height: 1867,
+      width: 960,
+      height: 960,
     },
     content: {
       en: {
-        title: "Café Menu Flyers",
-        alt: "Stacks of Café no Ponto Adams menu flyers",
-        caption: "Menu flyers with delivery details for a local café",
+        title: "Recent Project 07",
+        alt: "Recent Project 07 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
       },
       es: {
-        title: "Flyers de Menú de Café",
-        alt: "Pilas de flyers de menú de Café no Ponto Adams",
-        caption: "Flyers de menú con detalles de entrega para un café local",
+        title: "Proyecto Reciente 07",
+        alt: "Proyecto Reciente 07 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
       },
     },
   },
   {
-    id: "sports-program-flyers",
+    id: "work-08",
     serviceSlug: "printing",
-    featured: false,
+    featured: true,
     image: {
       src: "/images/portfolio/work-08.jpg",
-      width: 1400,
-      height: 1050,
+      width: 1268,
+      height: 1240,
     },
     content: {
       en: {
-        title: "Sports Program Flyers",
-        alt: "Shrink-wrapped stacks of Brazilian soccer program flyers",
-        caption: "Bulk-printed promotional flyers for a youth soccer program",
+        title: "Assorted Business Flyers",
+        alt: "Assorted printed flyers arranged on a tabletop",
+        caption: "Marketing and print production",
       },
       es: {
-        title: "Flyers de Programa Deportivo",
-        alt: "Pilas de flyers de programa de fútbol brasileño",
-        caption: "Flyers promocionales impresos en volumen para un programa juvenil",
+        title: "Flyers Comerciales Variados",
+        alt: "Flyers impresos variados sobre una mesa",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
       },
     },
   },
   {
-    id: "roofing-promo-flyer",
-    serviceSlug: "graphic-design",
-    featured: false,
-    image: {
-      src: "/images/portfolio/work-02.jpg",
-      width: 1400,
-      height: 788,
-    },
-    content: {
-      en: {
-        title: "Construction Promo Flyer",
-        alt: "Build Quality Construction promotional flyer with coupons",
-        caption: "Designed and printed promotional flyer with offers",
-      },
-      es: {
-        title: "Flyer Promocional de Construcción",
-        alt: "Flyer promocional de Build Quality Construction con cupones",
-        caption: "Flyer promocional diseñado e impreso con ofertas",
-      },
-    },
-  },
-  {
-    id: "mixed-print-collage",
-    serviceSlug: "fast-copy-print",
+    id: "work-09",
+    serviceSlug: "printing",
     featured: false,
     image: {
       src: "/images/portfolio/work-09.jpg",
-      width: 1400,
-      height: 1369,
+      width: 1600,
+      height: 1200,
     },
     content: {
       en: {
-        title: "Menus, Flyers & Cards",
-        alt: "Assorted printed menus, flyers, and promotional cards",
-        caption: "Everyday print jobs for local shops and events",
+        title: "Recent Project 09",
+        alt: "Recent Project 09 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
       },
       es: {
-        title: "Menús, Flyers y Tarjetas",
-        alt: "Menús, flyers y tarjetas promocionales impresos",
-        caption: "Trabajos diarios de impresión para negocios y eventos",
+        title: "Proyecto Reciente 09",
+        alt: "Proyecto Reciente 09 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
       },
     },
   },
   {
-    id: "vehicle-home-improvement",
-    serviceSlug: "vehicle-graphics",
-    featured: true,
-    image: {
-      src: "/images/portfolio/vehicle-01.jpg",
-      width: 1400,
-      height: 1050,
-    },
-    content: {
-      en: {
-        title: "Construction Van Lettering",
-        alt: "White Ford Transit van with JC Home Improvement vehicle graphics",
-        caption: "Commercial van lettering for a construction company",
-      },
-      es: {
-        title: "Rotulación de Van de Construcción",
-        alt: "Van Ford Transit blanca con gráficos de JC Home Improvement",
-        caption: "Rotulación comercial para empresa de construcción",
-      },
-    },
-  },
-  {
-    id: "vehicle-plumbing",
-    serviceSlug: "vehicle-graphics",
-    featured: true,
-    image: {
-      src: "/images/portfolio/vehicle-02.jpg",
-      width: 1080,
-      height: 1080,
-    },
-    content: {
-      en: {
-        title: "Plumbing Van Graphics",
-        alt: "Excellence Plumbing & Heating van with custom vinyl graphics",
-        caption: "Full-color vehicle graphics for a plumbing & heating brand",
-      },
-      es: {
-        title: "Gráficos para Van de Plomería",
-        alt: "Van de Excellence Plumbing & Heating con gráficos de vinilo",
-        caption: "Gráficos vehiculares a todo color para marca de plomería",
-      },
-    },
-  },
-  {
-    id: "vehicle-service-fleet",
-    serviceSlug: "vehicle-graphics",
+    id: "work-10",
+    serviceSlug: "signs",
     featured: false,
     image: {
-      src: "/images/portfolio/vehicle-03.jpg",
-      width: 1400,
-      height: 787,
+      src: "/images/portfolio/work-10.jpg",
+      width: 1448,
+      height: 1086,
     },
     content: {
       en: {
-        title: "Service Vehicle Branding",
-        alt: "Commercial service vehicle with custom lettering",
-        caption: "Vehicle branding for local service fleets",
+        title: "Multilingual Facade Graphics",
+        alt: "Multilingual welcome facade graphics for CCP Church Newark",
+        caption: "Large graphics and custom signs",
       },
       es: {
-        title: "Branding de Vehículo de Servicio",
-        alt: "Vehículo comercial de servicio con lettering personalizado",
-        caption: "Branding vehicular para flotas de servicio locales",
+        title: "Gr\u00e1ficos de Fachada Multiling\u00fce",
+        alt: "Gr\u00e1ficos de fachada de bienvenida multiling\u00fce para CCP Church Newark",
+        caption: "Gr\u00e1ficos grandes y letreros",
       },
     },
   },
   {
-    id: "vehicle-fleet-side",
-    serviceSlug: "vehicle-graphics",
-    featured: false,
-    image: {
-      src: "/images/portfolio/vehicle-04.jpg",
-      width: 1400,
-      height: 788,
-    },
-    content: {
-      en: {
-        title: "Fleet Side Graphics",
-        alt: "Side panel vehicle graphics on a branded work van",
-        caption: "Side-panel graphics for mobile advertising",
-      },
-      es: {
-        title: "Gráficos Laterales de Flota",
-        alt: "Gráficos laterales en una van de trabajo rotulada",
-        caption: "Gráficos laterales para publicidad móvil",
-      },
-    },
-  },
-  {
-    id: "business-cards-set-3",
+    id: "work-11",
     serviceSlug: "printing",
     featured: false,
     image: {
-      src: "/images/portfolio/bc-03.jpg",
-      width: 1400,
-      height: 1399,
+      src: "/images/portfolio/work-11.jpg",
+      width: 1448,
+      height: 1086,
     },
     content: {
       en: {
-        title: "Color Business Card Set",
-        alt: "Colorful custom business cards from recent print jobs",
-        caption: "Additional business card finishes and layouts",
+        title: "Premium Business Cards",
+        alt: "Close-up of custom printed business card sets",
+        caption: "Marketing and print production",
       },
       es: {
-        title: "Set de Tarjetas a Color",
-        alt: "Tarjetas de presentación a color de trabajos recientes",
-        caption: "Más acabados y layouts de tarjetas",
+        title: "Tarjetas Premium",
+        alt: "Primer plano de sets de tarjetas personalizadas",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
       },
     },
   },
   {
-    id: "business-cards-set-4",
+    id: "work-12",
     serviceSlug: "printing",
     featured: false,
     image: {
-      src: "/images/portfolio/bc-04.jpg",
-      width: 1400,
-      height: 1399,
+      src: "/images/portfolio/work-12.jpg",
+      width: 1283,
+      height: 1600,
     },
     content: {
       en: {
-        title: "Premium Card Finishes",
-        alt: "Premium business card printing samples",
-        caption: "Clean typography and production-ready card designs",
+        title: "Recent Project 12",
+        alt: "Recent Project 12 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
       },
       es: {
-        title: "Acabados Premium de Tarjetas",
-        alt: "Muestras premium de impresión de tarjetas",
-        caption: "Tipografía limpia y diseños listos para producción",
+        title: "Proyecto Reciente 12",
+        alt: "Proyecto Reciente 12 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
       },
     },
   },
   {
-    id: "branded-promo-pack",
-    serviceSlug: "custom-apparel",
+    id: "work-13",
+    serviceSlug: "printing",
     featured: false,
     image: {
-      src: "/images/portfolio/work-bag.jpg",
-      width: 960,
-      height: 644,
+      src: "/images/portfolio/work-13.jpg",
+      width: 1448,
+      height: 1086,
     },
     content: {
       en: {
-        title: "Branded Promo Pack",
-        alt: "Lord Signs & Printing branded pouch, business cards, and social media tags",
-        caption: "Custom promotional materials for the shop brand",
+        title: "Presentation Folders",
+        alt: "Custom presentation folders for Gary F. Gardner",
+        caption: "Marketing and print production",
       },
       es: {
-        title: "Kit Promocional de Marca",
-        alt: "Estuche, tarjetas y tags de redes sociales de Lord Signs & Printing",
-        caption: "Materiales promocionales personalizados de la marca",
+        title: "Carpetas de Presentaci\u00f3n",
+        alt: "Carpetas de presentaci\u00f3n personalizadas para Gary F. Gardner",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
       },
     },
   },
   {
-    id: "extra-flyer-stack",
-    serviceSlug: "fast-copy-print",
+    id: "work-14",
+    serviceSlug: "printing",
     featured: false,
     image: {
-      src: "/images/portfolio/flyer-extra-01.jpg",
-      width: 1400,
-      height: 1867,
+      src: "/images/portfolio/work-14.jpg",
+      width: 1448,
+      height: 1086,
     },
     content: {
       en: {
-        title: "High-Volume Flyer Stacks",
-        alt: "Tall stacks of freshly printed flyers ready for pickup",
-        caption: "Fast turnaround copy and flyer batches",
+        title: "Gala Invitations",
+        alt: "Gold foil gala invitation printing",
+        caption: "Marketing and print production",
       },
       es: {
-        title: "Pilas de Flyers en Alto Volumen",
-        alt: "Pilas altas de flyers recién impresos listos para retiro",
-        caption: "Lotes rápidos de copia e impresión de flyers",
+        title: "Invitaciones de Gala",
+        alt: "Impresi\u00f3n de invitaciones de gala con foil dorado",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-15",
+    serviceSlug: "printing",
+    featured: false,
+    image: {
+      src: "/images/portfolio/work-15.jpg",
+      width: 1200,
+      height: 1600,
+    },
+    content: {
+      en: {
+        title: "Print Project 15",
+        alt: "Print Project 15 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Print Project 15",
+        alt: "Print Project 15 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-16",
+    serviceSlug: "printing",
+    featured: false,
+    image: {
+      src: "/images/portfolio/work-16.jpg",
+      width: 1200,
+      height: 1600,
+    },
+    content: {
+      en: {
+        title: "Print Project 16",
+        alt: "Print Project 16 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Print Project 16",
+        alt: "Print Project 16 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-17",
+    serviceSlug: "printing",
+    featured: false,
+    image: {
+      src: "/images/portfolio/work-17.jpg",
+      width: 1200,
+      height: 1600,
+    },
+    content: {
+      en: {
+        title: "Print Project 17",
+        alt: "Print Project 17 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Print Project 17",
+        alt: "Print Project 17 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-18",
+    serviceSlug: "printing",
+    featured: false,
+    image: {
+      src: "/images/portfolio/work-18.jpg",
+      width: 1600,
+      height: 1200,
+    },
+    content: {
+      en: {
+        title: "Print Project 18",
+        alt: "Print Project 18 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Print Project 18",
+        alt: "Print Project 18 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-19",
+    serviceSlug: "printing",
+    featured: false,
+    image: {
+      src: "/images/portfolio/work-19.jpg",
+      width: 1600,
+      height: 1200,
+    },
+    content: {
+      en: {
+        title: "Print Project 19",
+        alt: "Print Project 19 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Print Project 19",
+        alt: "Print Project 19 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-20",
+    serviceSlug: "printing",
+    featured: false,
+    image: {
+      src: "/images/portfolio/work-20.jpg",
+      width: 1600,
+      height: 1200,
+    },
+    content: {
+      en: {
+        title: "Print Project 20",
+        alt: "Print Project 20 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Print Project 20",
+        alt: "Print Project 20 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-21",
+    serviceSlug: "printing",
+    featured: false,
+    image: {
+      src: "/images/portfolio/work-21.jpg",
+      width: 1200,
+      height: 1600,
+    },
+    content: {
+      en: {
+        title: "Print Project 21",
+        alt: "Print Project 21 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Print Project 21",
+        alt: "Print Project 21 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-22",
+    serviceSlug: "printing",
+    featured: false,
+    image: {
+      src: "/images/portfolio/work-22.jpg",
+      width: 1600,
+      height: 1200,
+    },
+    content: {
+      en: {
+        title: "Print Project 22",
+        alt: "Print Project 22 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Print Project 22",
+        alt: "Print Project 22 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-23",
+    serviceSlug: "printing",
+    featured: false,
+    image: {
+      src: "/images/portfolio/work-23.jpg",
+      width: 1600,
+      height: 1200,
+    },
+    content: {
+      en: {
+        title: "Print Project 23",
+        alt: "Print Project 23 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Print Project 23",
+        alt: "Print Project 23 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-24",
+    serviceSlug: "printing",
+    featured: false,
+    image: {
+      src: "/images/portfolio/work-24.jpg",
+      width: 320,
+      height: 240,
+    },
+    content: {
+      en: {
+        title: "Print Project 24",
+        alt: "Print Project 24 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Print Project 24",
+        alt: "Print Project 24 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-25",
+    serviceSlug: "printing",
+    featured: false,
+    image: {
+      src: "/images/portfolio/work-25.jpg",
+      width: 640,
+      height: 480,
+    },
+    content: {
+      en: {
+        title: "Print Project 25",
+        alt: "Print Project 25 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Print Project 25",
+        alt: "Print Project 25 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-26",
+    serviceSlug: "printing",
+    featured: false,
+    image: {
+      src: "/images/portfolio/work-26.jpg",
+      width: 640,
+      height: 480,
+    },
+    content: {
+      en: {
+        title: "Print Project 26",
+        alt: "Print Project 26 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Print Project 26",
+        alt: "Print Project 26 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-27",
+    serviceSlug: "printing",
+    featured: false,
+    image: {
+      src: "/images/portfolio/work-27.jpg",
+      width: 1600,
+      height: 1200,
+    },
+    content: {
+      en: {
+        title: "Print Project 27",
+        alt: "Print Project 27 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Print Project 27",
+        alt: "Print Project 27 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
+      },
+    },
+  },
+  {
+    id: "work-28",
+    serviceSlug: "printing",
+    featured: false,
+    image: {
+      src: "/images/portfolio/work-28.jpg",
+      width: 1600,
+      height: 1200,
+    },
+    content: {
+      en: {
+        title: "Print Project 28",
+        alt: "Print Project 28 produced by Lord Signs & Printing",
+        caption: "Marketing and print production",
+      },
+      es: {
+        title: "Print Project 28",
+        alt: "Print Project 28 producido por Lord Signs & Printing",
+        caption: "Producci\u00f3n de impresi\u00f3n y marketing",
       },
     },
   },
