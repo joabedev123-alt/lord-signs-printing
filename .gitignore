@@ -34,6 +34,8 @@ next-env.d.ts
 /public/images/veicles/
 /public/passta fotos completas/
 /public/passta fotos completas.rar
+/public/fotos web/
+/public/fotos web.rar
 
 # keep large media out of the web bundle unless optimized and referenced
 /public/**/*.mp4
