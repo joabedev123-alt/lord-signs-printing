@@ -36,7 +36,7 @@ export const esDictionary: Dictionary = {
     servicesEyebrow: "Nuestros Servicios",
     servicesTitle: "¿Qué Podemos Crear para Ti?",
     servicesSubtitle:
-      "Seis categorías principales para ayudar a negocios, equipos y personas a destacar en Newark.",
+      "Categorías principales de impresión para ayudar a negocios, equipos y personas a destacar en Newark.",
     exploreService: "Ver Detalles",
     workEyebrow: "Trabajos Destacados",
     workTitle: "Mira lo Que Hemos Hecho",

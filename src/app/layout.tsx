@@ -21,7 +21,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: SITE_CONFIG.siteUrl ? new URL(SITE_CONFIG.siteUrl) : undefined,
+  metadataBase: new URL(
+    SITE_CONFIG.siteUrl || "https://lord-signs-printing.vercel.app",
+  ),
   title: {
     default: `${SITE_CONFIG.businessName} | Print Shop in Newark, NJ`,
     template: `%s`,

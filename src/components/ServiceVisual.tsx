@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { Locale } from "@/config/site";
-import type { ServiceDefinition } from "@/content/services";
+import type { MediaAsset, ServiceDefinition } from "@/content/services";
 import styles from "./ServiceVisual.module.css";
 
 interface ServiceVisualProps {
@@ -8,6 +8,7 @@ interface ServiceVisualProps {
   locale: Locale;
   variant?: "card" | "hero";
   priority?: boolean;
+  imageOverride?: MediaAsset;
 }
 
 export function ServiceVisual({
@@ -15,9 +16,12 @@ export function ServiceVisual({
   locale,
   variant = "card",
   priority = false,
+  imageOverride,
 }: ServiceVisualProps) {
   const content = service.content[locale];
-  const asset = variant === "hero" ? service.heroImage || service.cardImage : service.cardImage;
+  const asset =
+    imageOverride ||
+    (variant === "hero" ? service.heroImage || service.cardImage : service.cardImage);
 
   if (asset) {
     return (

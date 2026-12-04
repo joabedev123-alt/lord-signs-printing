@@ -34,7 +34,7 @@ export const enDictionary = {
     servicesEyebrow: "Our Services",
     servicesTitle: "What Can We Create for You?",
     servicesSubtitle:
-      "Six core categories built to help businesses, teams, and individuals stand out in Newark and beyond.",
+      "Core print categories for businesses, teams, and individuals who want to stand out in Newark and beyond.",
     exploreService: "Learn More",
     workEyebrow: "Featured Work",
     workTitle: "See What We’ve Made",

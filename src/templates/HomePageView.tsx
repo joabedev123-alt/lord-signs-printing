@@ -3,6 +3,7 @@ import Link from "next/link";
 import { SITE_CONFIG, type Locale } from "@/config/site";
 import { getDictionary } from "@/content/dictionaries";
 import { SERVICES, getServiceBySlug } from "@/content/services";
+import { HOME_SERVICE_CARDS } from "@/content/homeServiceCards";
 import {
   getFeaturedPortfolioItems,
   hasPortfolioItems,
@@ -121,14 +122,23 @@ export function HomePageView({ locale }: HomePageViewProps) {
           </div>
 
           <div className={styles.servicesGrid}>
-            {SERVICES.map((service) => (
-              <ServiceCard
-                key={service.slug}
-                service={service}
-                locale={locale}
-                actionLabel={dict.home.exploreService}
-              />
-            ))}
+            {HOME_SERVICE_CARDS.map((card) => {
+              const service = getServiceBySlug(card.serviceSlug);
+              if (!service) return null;
+              return (
+                <ServiceCard
+                  key={card.id}
+                  service={service}
+                  locale={locale}
+                  actionLabel={dict.home.exploreService}
+                  titleOverride={card.title[locale]}
+                  descriptionOverride={card.description[locale]}
+                  imageOverride={card.image}
+                  works={card.works[locale]}
+                  highlights={card.highlights?.[locale]}
+                />
+              );
+            })}
           </div>
         </div>
       </section>

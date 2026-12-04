@@ -58,14 +58,14 @@ export const SERVICES: ServiceDefinition[] = [
     relatedSlugs: ["fast-copy-print", "graphic-design", "signs"],
 cardImage: {
   src: "/images/services/title-cards/marketing-products.jpg",
-  alt: "Marketing Products showcase with business cards, flyers, folders, and print materials",
+  alt: "Marketing Products with wide-format printer, business cards, flyers, folders, and print materials",
   width: 1558,
   height: 1009,
 },
 heroImage: {
-  src: "/images/services/printing/printing-hero.jpg",
-  alt: "Marketing materials showcase with cards, folders, stickers, magnets, and flyers",
-  width: 1559,
+  src: "/images/services/title-cards/marketing-products.jpg",
+  alt: "Marketing Products with wide-format printer, business cards, flyers, folders, and print materials",
+  width: 1558,
   height: 1009,
 },
     galleryImages: [
@@ -121,11 +121,10 @@ heroImage: {
     ],
     content: {
       en: {
-        name: "Printing",
-        cardTitle: "Marketing Products",
+        name: "Marketing Material",
         shortDescription:
-          "Marketing materials that make a strong first impression—business cards, flyers, magnets, folders, and more.",
-        pageHeadline: "Marketing Material Printing in Newark, NJ",
+          "Business cards, labels, stickers, postcards, door hangers, folders, flyers, menus, posters, magnets, and more.",
+        pageHeadline: "Marketing Material in Newark, NJ",
         intro:
           "Make a strong first impression with professionally printed marketing materials for your business, event, or promotion. Tell us what you need printed and our team will help you move forward with a clear quote.",
         editorialTag: "Marketing Material",
@@ -134,7 +133,6 @@ heroImage: {
           "Custom labels, stickers & magnets",
           "Folders, menus & door hangers",
         ],
-        featuredHighlights: ["Magnet Signs", "Custom Magnets"],
         productLines: [
           "Business Cards",
           "Custom Labels and Stickers",
@@ -166,11 +164,10 @@ heroImage: {
           "Business cards, flyers, magnets, folders, stickers, and more. Professional marketing material printing in Newark, NJ.",
       },
       es: {
-        name: "Impresión",
-        cardTitle: "Productos de Marketing",
+        name: "Material de Marketing",
         shortDescription:
-          "Materiales de marketing que causan una gran primera impresión: tarjetas, flyers, imanes, carpetas y más.",
-        pageHeadline: "Impresión de Materiales de Marketing en Newark, NJ",
+          "Tarjetas, etiquetas, stickers, postales, door hangers, carpetas, flyers, menús, pósteres, imanes y más.",
+        pageHeadline: "Material de Marketing en Newark, NJ",
         intro:
           "Causa una gran primera impresión con materiales de marketing impresos profesionalmente para tu negocio, evento o promoción. Cuéntanos qué necesitas imprimir y te ayudamos con una cotización clara.",
         editorialTag: "Material de Marketing",
@@ -179,7 +176,6 @@ heroImage: {
           "Etiquetas, stickers e imanes",
           "Carpetas, menús y door hangers",
         ],
-        featuredHighlights: ["Magnet Signs", "Imanes personalizados"],
         productLines: [
           "Tarjetas de presentación",
           "Etiquetas y stickers personalizados",
@@ -398,11 +394,10 @@ heroImage: {
     ],
     content: {
       en: {
-        name: "Signs",
-        cardTitle: "Large Format & Signs",
+        name: "Large Graphics",
         shortDescription:
-          "Large graphics that get you noticed—banners, wall graphics, yard signs, flags, rigid signs, and more.",
-        pageHeadline: "Large Graphics & Custom Signs in Newark, NJ",
+          "Banners, backdrops, aluminum signs, floor graphics, wall graphics, yard signs, window graphics, sidewalk signs, flags, rigid signs, and more.",
+        pageHeadline: "Large Graphics in Newark, NJ",
         intro:
           "Get noticed with custom signs and large graphics that help customers find your business and see your message. Share where your sign will be used and the approximate size so we can prepare your quote.",
         editorialTag: "Large Graphics",
@@ -411,7 +406,6 @@ heroImage: {
           "Wall, window & floor graphics",
           "Yard, sidewalk & rigid signs",
         ],
-        featuredHighlights: ["Magnet Signs", "Aluminum Signs"],
         productLines: [
           "Banners",
           "Backdrops",
@@ -423,7 +417,7 @@ heroImage: {
           "Sidewalk Signs",
           "Flags",
           "Rigid Signs",
-          "And more",
+          "And More",
         ],
         quoteChecklist: [
           "Purpose of the sign and message you want to display",
@@ -442,11 +436,10 @@ heroImage: {
           "Banners, wall graphics, yard signs, flags, rigid signs, and more. Custom large graphics in Newark, NJ.",
       },
       es: {
-        name: "Letreros",
-        cardTitle: "Gran Formato y Letreros",
+        name: "Gráficos Grandes",
         shortDescription:
-          "Gráficos grandes para destacar: banners, wall graphics, yard signs, banderas, letreros rígidos y más.",
-        pageHeadline: "Gráficos Grandes y Letreros en Newark, NJ",
+          "Banners, backdrops, letreros de aluminio, floor graphics, wall graphics, yard signs, window graphics, sidewalk signs, banderas, letreros rígidos y más.",
+        pageHeadline: "Gráficos Grandes en Newark, NJ",
         intro:
           "Destaca tu negocio con letreros y gráficos grandes que ayudan a los clientes a encontrarte y ver tu mensaje. Compártenos dónde se usará y las medidas aproximadas para cotizar tu proyecto.",
         editorialTag: "Gráficos Grandes",
@@ -455,7 +448,6 @@ heroImage: {
           "Gráficos de pared, ventana y piso",
           "Yard, sidewalk y letreros rígidos",
         ],
-        featuredHighlights: ["Magnet Signs", "Letreros de aluminio"],
         productLines: [
           "Banners",
           "Backdrops",
@@ -529,29 +521,28 @@ heroImage: {
     ],
     content: {
       en: {
-        name: "Custom Apparel",
-        cardTitle: "Custom Apparel",
+        name: "Custom Branded Apparel",
         shortDescription:
-          "Put your brand on custom apparel and promotional products for your business, team, or next event.",
+          "Put your brand on custom apparel for your business, team, or next event with DTF, silk screen, and embroidery.",
         pageHeadline: "Custom Branded Apparel in Newark, NJ",
         intro:
           "Put your brand on custom apparel for your business, team, or next event. We offer DTF printing, silk screen printing, and embroidery for everything from staff uniforms to event shirts. Share your garment type, quantity, and sizes to request a quote.",
-        editorialTag: "Apparel & Promo",
+        editorialTag: "Custom Apparel",
         editorialHighlights: [
-          "DTF, silk screen & embroidery",
-          "Uniforms, caps & event shirts",
-          "Bags, mugs, pens & giveaways",
+          "DTF printing",
+          "Silk screen printing",
+          "Embroidery for uniforms and event shirts",
         ],
         productLines: [
-          "Uniforms",
-          "Caps",
           "Bags",
           "Promotional Giveaways",
+          "Uniforms",
+          "Caps",
           "Pens",
           "Mugs",
           "Stainless Steel Bottles",
           "Mouse Pads",
-          "And more",
+          "And More",
         ],
         quoteChecklist: [
           "Type of garment or apparel item",
@@ -572,23 +563,22 @@ heroImage: {
       },
       es: {
         name: "Ropa Personalizada",
-        cardTitle: "Ropa Personalizada",
         shortDescription:
-          "Lleva tu marca en ropa personalizada y productos promocionales para tu negocio, equipo o próximo evento.",
+          "Pon tu marca en ropa personalizada con DTF, serigrafía y bordado para tu negocio, equipo o evento.",
         pageHeadline: "Ropa Personalizada en Newark, NJ",
         intro:
           "Pon tu marca en ropa personalizada para tu negocio, equipo o próximo evento. Ofrecemos impresión DTF, serigrafía y bordado para uniformes, camisetas de eventos y más. Compártenos el tipo de prenda, cantidad y tallas para cotizar.",
-        editorialTag: "Ropa y Promo",
+        editorialTag: "Ropa Personalizada",
         editorialHighlights: [
-          "DTF, serigrafía y bordado",
-          "Uniformes, gorras y camisetas",
-          "Bolsas, tazas, bolígrafos y regalos",
+          "Impresión DTF",
+          "Serigrafía",
+          "Bordado para uniformes y camisetas",
         ],
         productLines: [
-          "Uniformes",
-          "Gorras",
           "Bolsas",
           "Regalos promocionales",
+          "Uniformes",
+          "Gorras",
           "Bolígrafos",
           "Tazas",
           "Botellas de acero inoxidable",
@@ -663,18 +653,17 @@ heroImage: {
     ],
     content: {
       en: {
-        name: "Vehicle Graphics",
-        cardTitle: "Vehicle Signs",
+        name: "Custom Vehicle Graphics",
         shortDescription:
-          "Take your brand on the road with vehicle graphics, magnet signs, and truck door signs.",
+          "Custom vehicle graphics in Newark, NJ—with specialty focus on Magnet Signs and Truck Door Signs.",
         pageHeadline: "Custom Vehicle Graphics in Newark, NJ",
         intro:
           "Take your brand on the road with custom graphics for your vehicle. Whether you need full vehicle branding, magnet signs, or truck door signs, share your vehicle details and coverage goals to start your quote.",
-        editorialTag: "Mobile Branding",
+        editorialTag: "Vehicle Graphics",
         editorialHighlights: [
           "Commercial vans, trucks & cars",
-          "Magnet signs for flexible branding",
-          "Truck door signs with high impact",
+          "Magnet Signs for flexible branding",
+          "Truck Door Signs with high impact",
         ],
         featuredHighlights: ["Magnet Signs", "Truck Door Signs"],
         productLines: [
@@ -702,23 +691,22 @@ heroImage: {
       },
       es: {
         name: "Rotulación Vehicular",
-        cardTitle: "Señalización Vehicular",
         shortDescription:
-          "Lleva tu marca a todas partes con rotulación vehicular, magnet signs y letreros para puertas de camión.",
+          "Rotulación vehicular en Newark, NJ—con destaque en Magnet Signs y Truck Door Signs.",
         pageHeadline: "Rotulación Vehicular en Newark, NJ",
         intro:
           "Lleva tu marca a todas partes con gráficos personalizados para tu vehículo. Ya sea branding completo, magnet signs o truck door signs, compártenos los datos del vehículo y el área que deseas personalizar.",
-        editorialTag: "Marca en Movimiento",
+        editorialTag: "Rotulación Vehicular",
         editorialHighlights: [
           "Vans, camionetas y autos comerciales",
-          "Magnet signs para branding flexible",
-          "Truck door signs de alto impacto",
+          "Magnet Signs para branding flexible",
+          "Truck Door Signs de alto impacto",
         ],
         featuredHighlights: ["Magnet Signs", "Truck Door Signs"],
         productLines: [
           "Rotulación vehicular",
-          "Magnet signs",
-          "Truck door signs",
+          "Magnet Signs",
+          "Truck Door Signs",
           "Branding parcial o completo",
           "Lettering para flotas",
         ],
@@ -746,10 +734,10 @@ heroImage: {
     accentColor: "blue",
     relatedSlugs: ["printing", "fast-copy-print", "signs", "custom-apparel"],
 cardImage: {
-  src: "/images/services/title-cards/advertising-products.jpg",
-  alt: "Advertising Products showcase with branded bags, mugs, pens, and promo items",
-  width: 1492,
-  height: 1054,
+  src: "/images/services/graphic-design/design-card.jpg",
+  alt: "Navy foil stationery and design-ready print materials",
+  width: 1448,
+  height: 1086,
 },
 heroImage: {
   src: "/images/services/graphic-design/design-hero.jpg",
@@ -790,7 +778,6 @@ heroImage: {
     content: {
       en: {
         name: "Graphic Design",
-        cardTitle: "Advertising Products",
         shortDescription:
           "Turn your ideas into artwork for print, signs, apparel, vehicle graphics, and more.",
         pageHeadline: "Graphic Design Services in Newark, NJ",
@@ -820,7 +807,6 @@ heroImage: {
       },
       es: {
         name: "Diseño Gráfico",
-        cardTitle: "Productos Publicitarios",
         shortDescription:
           "Convierte tus ideas en diseños listos para impresión, letreros, ropa personalizada y más.",
         pageHeadline: "Diseño Gráfico en Newark, NJ",
