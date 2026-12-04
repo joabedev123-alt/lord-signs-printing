@@ -70,6 +70,19 @@ export function ServiceDetailView({ locale, service }: ServiceDetailViewProps) {
                 </div>
               )}
 
+              {content.productLines && content.productLines.length > 0 && (
+                <div className={styles.productLineBlock}>
+                  <p className={styles.productLineLabel}>
+                    {content.name}
+                  </p>
+                  <ul className={styles.productLineList}>
+                    {content.productLines.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
               <ul className={styles.highlights}>
                 {content.editorialHighlights.map((item) => (
                   <li key={item} className={styles.highlightChip}>

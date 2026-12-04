@@ -134,8 +134,6 @@ export function HomePageView({ locale }: HomePageViewProps) {
                   titleOverride={card.title[locale]}
                   descriptionOverride={card.description[locale]}
                   imageOverride={card.image}
-                  works={card.works[locale]}
-                  highlights={card.highlights?.[locale]}
                 />
               );
             })}

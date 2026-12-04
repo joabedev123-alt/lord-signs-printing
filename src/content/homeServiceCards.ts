@@ -7,12 +7,11 @@ export interface HomeServiceCard {
   image: MediaAsset;
   title: Record<Locale, string>;
   description: Record<Locale, string>;
-  works: Record<Locale, string[]>;
-  highlights?: Record<Locale, string[]>;
 }
 
 /**
- * Home "Our Services" showcase built from Fotos Titulos category images.
+ * Home "Our Services" showcase — titles/images only.
+ * Full product lists live on each service detail page.
  */
 export const HOME_SERVICE_CARDS: HomeServiceCard[] = [
   {
@@ -29,36 +28,8 @@ export const HOME_SERVICE_CARDS: HomeServiceCard[] = [
       es: "Material de Marketing",
     },
     description: {
-      en: "Make a strong first impression with professionally printed marketing materials for your business, event, or promotion.",
-      es: "Causa una gran primera impresión con materiales de marketing impresos profesionalmente para tu negocio, evento o promoción.",
-    },
-    works: {
-      en: [
-        "Business Cards",
-        "Custom Labels and Stickers",
-        "Postcards",
-        "Door Hangers",
-        "Table Tents",
-        "Presentation Folders",
-        "Flyers",
-        "Menus",
-        "Printed Posters",
-        "Magnets",
-        "And more",
-      ],
-      es: [
-        "Tarjetas de presentación",
-        "Etiquetas y stickers personalizados",
-        "Postales",
-        "Door hangers",
-        "Table tents",
-        "Carpetas de presentación",
-        "Flyers",
-        "Menús",
-        "Pósteres impresos",
-        "Imanes",
-        "Y más",
-      ],
+      en: "Marketing materials that make a strong first impression—business cards, flyers, magnets, folders, and more.",
+      es: "Materiales de marketing que causan una gran primera impresión: tarjetas, flyers, imanes, carpetas y más.",
     },
   },
   {
@@ -78,26 +49,6 @@ export const HOME_SERVICE_CARDS: HomeServiceCard[] = [
       en: "Quick copy and print services for plans, documents, club flyers, binding, lamination, and everyday finishing.",
       es: "Servicios rápidos de copia e impresión para planos, documentos, flyers, encuadernación, plastificación y acabados.",
     },
-    works: {
-      en: [
-        "Architectural Plan Printing",
-        "Copies & Document Printing",
-        "Color and Black & White",
-        "Scanning & Faxing",
-        "Club Flyers — Color or B&W",
-        "Binding & Laminating",
-        "11 x 17 in. Posters",
-      ],
-      es: [
-        "Impresión de planos de arquitectura",
-        "Copias e impresión de documentos",
-        "Color y blanco y negro",
-        "Escaneo y fax",
-        "Club flyers — color o B/N",
-        "Encuadernación y plastificación",
-        "Pósteres 11 x 17 in.",
-      ],
-    },
   },
   {
     id: "large-format-signs",
@@ -113,36 +64,8 @@ export const HOME_SERVICE_CARDS: HomeServiceCard[] = [
       es: "Gráficos Grandes",
     },
     description: {
-      en: "Get noticed with custom signs and large graphics that help customers find your business and see your message.",
-      es: "Destaca tu negocio con letreros y gráficos grandes que ayudan a los clientes a encontrarte y ver tu mensaje.",
-    },
-    works: {
-      en: [
-        "Banners",
-        "Backdrops",
-        "Aluminum Signs",
-        "Floor Graphics",
-        "Wall Graphics",
-        "Yard Signs",
-        "Window Graphics",
-        "Sidewalk Signs",
-        "Flags",
-        "Rigid Signs",
-        "And More",
-      ],
-      es: [
-        "Banners",
-        "Backdrops",
-        "Letreros de aluminio",
-        "Floor graphics",
-        "Wall graphics",
-        "Yard signs",
-        "Window graphics",
-        "Sidewalk signs",
-        "Banderas",
-        "Letreros rígidos",
-        "Y más",
-      ],
+      en: "Large graphics that get you noticed—banners, wall graphics, yard signs, flags, rigid signs, and more.",
+      es: "Gráficos grandes para destacar: banners, wall graphics, yard signs, banderas, letreros rígidos y más.",
     },
   },
   {
@@ -159,12 +82,8 @@ export const HOME_SERVICE_CARDS: HomeServiceCard[] = [
       es: "Ropa Personalizada",
     },
     description: {
-      en: "Put your brand on custom apparel for your business, team, or next event. We offer DTF printing, silk screen printing, and embroidery for everything from staff uniforms to event shirts. Share your garment type, quantity, and sizes to request a quote.",
-      es: "Pon tu marca en ropa personalizada para tu negocio, equipo o próximo evento. Ofrecemos impresión DTF, serigrafía y bordado para uniformes, camisetas de eventos y más. Compártenos el tipo de prenda, cantidad y tallas para cotizar.",
-    },
-    works: {
-      en: ["Uniforms", "Caps", "Event shirts", "DTF printing", "Silk screen", "Embroidery"],
-      es: ["Uniformes", "Gorras", "Camisetas de eventos", "Impresión DTF", "Serigrafía", "Bordado"],
+      en: "Put your brand on custom apparel for your business, team, or next event.",
+      es: "Pon tu marca en ropa personalizada para tu negocio, equipo o próximo evento.",
     },
   },
   {
@@ -181,28 +100,8 @@ export const HOME_SERVICE_CARDS: HomeServiceCard[] = [
       es: "Rotulación Vehicular",
     },
     description: {
-      en: "Take your brand on the road with custom graphics for your vehicle. Whether you need full vehicle branding, magnet signs, or truck door signs, share your vehicle details and coverage goals to start your quote.",
-      es: "Lleva tu marca a todas partes con gráficos personalizados para tu vehículo. Ya sea branding completo, magnet signs o truck door signs, compártenos los datos del vehículo para cotizar.",
-    },
-    works: {
-      en: [
-        "Vehicle Graphics",
-        "Magnet Signs",
-        "Truck Door Signs",
-        "Partial & full vehicle branding",
-        "Fleet lettering",
-      ],
-      es: [
-        "Rotulación vehicular",
-        "Magnet Signs",
-        "Truck Door Signs",
-        "Branding parcial o completo",
-        "Lettering para flotas",
-      ],
-    },
-    highlights: {
-      en: ["Magnet Signs", "Truck Door Signs"],
-      es: ["Magnet Signs", "Truck Door Signs"],
+      en: "Take your brand on the road with vehicle graphics, magnet signs, and truck door signs.",
+      es: "Lleva tu marca a todas partes con rotulación vehicular, magnet signs y truck door signs.",
     },
   },
   {
@@ -219,32 +118,8 @@ export const HOME_SERVICE_CARDS: HomeServiceCard[] = [
       es: "Promocionales",
     },
     description: {
-      en: "Promo products that put your brand in their hands—perfect for businesses, teams, and events.",
-      es: "Productos promocionales que ponen tu marca en sus manos—ideales para negocios, equipos y eventos.",
-    },
-    works: {
-      en: [
-        "Bags",
-        "Promotional Giveaways",
-        "Uniforms",
-        "Caps",
-        "Pens",
-        "Mugs",
-        "Stainless Steel Bottles",
-        "Mouse Pads",
-        "And More",
-      ],
-      es: [
-        "Bolsas",
-        "Regalos promocionales",
-        "Uniformes",
-        "Gorras",
-        "Bolígrafos",
-        "Tazas",
-        "Botellas de acero inoxidable",
-        "Mouse pads",
-        "Y más",
-      ],
+      en: "Promo products that put your brand in their hands—bags, mugs, pens, and giveaways.",
+      es: "Productos promocionales que ponen tu marca en sus manos: bolsas, tazas, bolígrafos y regalos.",
     },
   },
 ];
