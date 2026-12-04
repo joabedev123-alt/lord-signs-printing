@@ -153,9 +153,10 @@ export const esDictionary: Dictionary = {
     eyebrow: "Contacto y Cotizaciones",
     title: "Solicita una Cotización o Visítanos en Newark",
     subtitle:
-      "Comparte los detalles de tu proyecto para continuar directamente en WhatsApp o llámanos en horario de atención.",
+      "Comparte los detalles de tu proyecto y envíalos por WhatsApp o correo, o llámanos en horario de atención.",
     infoTitle: "Información de Contacto",
     phoneLabel: "Teléfono",
+    emailLabel: "Correo",
     whatsappLabel: "WhatsApp",
     whatsappLinkText: "Escribir por WhatsApp",
     addressLabel: "Dirección",
@@ -163,7 +164,7 @@ export const esDictionary: Dictionary = {
     getDirections: "Cómo Llegar",
     formTitle: "Cuéntanos Sobre Tu Proyecto",
     formSubtitle:
-      "Completa este breve formulario. Al continuar, se abrirá WhatsApp con tu mensaje prellenado para que confirmes el envío.",
+      "Completa este breve formulario y elige WhatsApp o correo para enviar tu cotización con los datos prellenados.",
     nameLabel: "Nombre",
     namePlaceholder: "Tu nombre completo",
     serviceLabel: "Servicio",
@@ -173,12 +174,16 @@ export const esDictionary: Dictionary = {
       "Incluye cantidad, medidas aproximadas, si ya tienes arte listo o datos del vehículo/prenda.",
     dateLabel: "Fecha Deseada",
     dateOptional: "Opcional",
+    sendMethodLabel: "¿Cómo deseas enviar tu solicitud?",
+    submitWhatsapp: "Enviar por WhatsApp",
+    submitEmail: "Enviar por Correo",
     submitButton: "Continuar en WhatsApp",
     confirmationNote:
-      "Tu solicitud se abrirá en WhatsApp con los datos prellenados. La confirmación del envío ocurre en WhatsApp.",
+      "Elige WhatsApp o correo abajo. Tus datos se abrirán prellenados para que revises y envíes.",
     openedNotice:
-      "Preparamos tu mensaje en WhatsApp. Si no se abrió automáticamente en una nueva pestaña, usa el botón de abajo.",
+      "Preparamos tu mensaje. Si no se abrió automáticamente, usa el botón de abajo.",
     openWhatsappFallback: "Abrir Mensaje de WhatsApp",
+    openEmailFallback: "Abrir Mensaje de Correo",
     errors: {
       nameRequired: "Por favor ingresa tu nombre.",
       serviceRequired: "Por favor selecciona un servicio para tu proyecto.",

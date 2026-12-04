@@ -236,6 +236,12 @@
   background-color: var(--color-ice);
 }
 
+@media (max-width: 480px) {
+  .servicesSection {
+    padding-block: var(--space-10);
+  }
+}
+
 @media (min-width: 768px) {
   .servicesSection {
     padding-block: var(--space-16);
@@ -254,6 +260,12 @@
   gap: var(--space-3);
   max-width: 660px;
   margin-bottom: var(--space-10);
+}
+
+@media (max-width: 480px) {
+  .sectionHeader {
+    margin-bottom: var(--space-7);
+  }
 }
 
 .sectionTitle {
@@ -292,6 +304,12 @@
   border-bottom: 1px solid var(--color-border);
 }
 
+@media (max-width: 480px) {
+  .workSection {
+    padding-block: var(--space-10);
+  }
+}
+
 .workHeaderRow {
   display: flex;
   flex-direction: column;
@@ -316,6 +334,12 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--space-6);
+}
+
+@media (max-width: 480px) {
+  .workGrid {
+    gap: var(--space-4);
+  }
 }
 
 @media (min-width: 640px) {
@@ -376,6 +400,13 @@
 .workItemTitle {
   font-size: 1.25rem;
   color: var(--color-navy);
+}
+
+@media (max-width: 480px) {
+  .workItemTitle {
+    font-size: 1.1rem;
+    line-height: 1.22;
+  }
 }
 
 .workItemDesc {
@@ -447,6 +478,12 @@
   padding-block: var(--space-16);
 }
 
+@media (max-width: 480px) {
+  .stepsInner {
+    padding-block: var(--space-10);
+  }
+}
+
 @media (min-width: 1024px) {
   .stepsInner {
     padding-block: var(--space-20);
@@ -493,6 +530,12 @@
   gap: var(--space-3);
 }
 
+@media (max-width: 480px) {
+  .stepCard {
+    padding: var(--space-5);
+  }
+}
+
 .stepNumber {
   font-family: var(--font-display);
   font-size: 2.2rem;
@@ -504,6 +547,12 @@
 .stepTitle {
   font-size: 1.55rem;
   color: #ffffff;
+}
+
+@media (max-width: 480px) {
+  .stepTitle {
+    font-size: 1.3rem;
+  }
 }
 
 .stepDesc {

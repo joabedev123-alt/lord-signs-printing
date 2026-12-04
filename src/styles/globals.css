@@ -119,6 +119,13 @@ ol {
   padding-right: max(var(--space-3), env(safe-area-inset-right));
 }
 
+@media (max-width: 359px) {
+  .container {
+    padding-inline: max(0.75rem, env(safe-area-inset-left));
+    padding-right: max(0.75rem, env(safe-area-inset-right));
+  }
+}
+
 @media (min-width: 360px) {
   .container {
     padding-inline: max(var(--space-4), env(safe-area-inset-left));
@@ -176,6 +183,14 @@ ol {
     color var(--transition-fast),
     transform var(--transition-fast);
   white-space: normal;
+}
+
+@media (max-width: 379px) {
+  .btn {
+    width: 100%;
+    min-height: 50px;
+    font-size: 0.95rem;
+  }
 }
 
 @media (min-width: 480px) {

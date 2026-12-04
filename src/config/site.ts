@@ -19,6 +19,10 @@ export const SITE_CONFIG = {
     number: "19735220019",
     baseUrl: "https://wa.me/19735220019",
   },
+  email: {
+    display: "lordprinting@gmail.com",
+    href: "mailto:lordprinting@gmail.com",
+  },
   hours: {
     en: "Monday–Friday, 10:00 AM–6:00 PM",
     es: "Lunes a viernes, 10:00 AM–6:00 PM",

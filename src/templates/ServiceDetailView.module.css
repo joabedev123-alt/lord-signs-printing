@@ -533,6 +533,14 @@
     box-shadow var(--transition-fast);
 }
 
+@media (max-width: 480px) {
+  .relatedCard {
+    align-items: flex-start;
+    padding: var(--space-5);
+    gap: var(--space-3);
+  }
+}
+
 .relatedCard:hover {
   border-color: var(--color-navy);
   transform: translateY(-2px);
@@ -562,6 +570,12 @@
 .relatedTitle {
   font-size: 1.4rem;
   color: var(--color-navy);
+}
+
+@media (max-width: 480px) {
+  .relatedTitle {
+    font-size: 1.15rem;
+  }
 }
 
 .relatedDesc {

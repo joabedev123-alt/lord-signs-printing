@@ -151,9 +151,10 @@ export const enDictionary = {
     eyebrow: "Contact & Quotes",
     title: "Request a Quote or Visit Our Newark Shop",
     subtitle:
-      "Share your project details below to continue directly on WhatsApp, or call us during business hours.",
+      "Share your project details below and send them by WhatsApp or email, or call us during business hours.",
     infoTitle: "Direct Contact Information",
     phoneLabel: "Phone",
+    emailLabel: "Email",
     whatsappLabel: "WhatsApp",
     whatsappLinkText: "Chat on WhatsApp",
     addressLabel: "Address",
@@ -161,7 +162,7 @@ export const enDictionary = {
     getDirections: "Get Directions",
     formTitle: "Tell Us About Your Project",
     formSubtitle:
-      "Complete the short form below. When you continue, your details will open pre-filled in WhatsApp so you can confirm and send.",
+      "Complete the short form below, then choose WhatsApp or email to send your quote request with the details pre-filled.",
     nameLabel: "Name",
     namePlaceholder: "Your full name",
     serviceLabel: "Service",
@@ -171,12 +172,16 @@ export const enDictionary = {
       "Include quantity, approximate size, whether you have artwork ready, or vehicle/garment details.",
     dateLabel: "Desired Date",
     dateOptional: "Optional",
+    sendMethodLabel: "How would you like to send your request?",
+    submitWhatsapp: "Send via WhatsApp",
+    submitEmail: "Send via Email",
     submitButton: "Continue on WhatsApp",
     confirmationNote:
-      "Your quote request will open in WhatsApp with your details pre-filled. You confirm and send the message there.",
+      "Choose WhatsApp or email below. Your details will open pre-filled so you can review and send.",
     openedNotice:
-      "WhatsApp has been prepared with your quote details. If a new tab did not open automatically, use the button below.",
+      "Your message has been prepared. If it did not open automatically, use the button below.",
     openWhatsappFallback: "Open WhatsApp Message",
+    openEmailFallback: "Open Email Message",
     errors: {
       nameRequired: "Please enter your name.",
       serviceRequired: "Please choose a service for your project.",
@@ -336,6 +341,7 @@ export type Dictionary = {
     subtitle: string;
     infoTitle: string;
     phoneLabel: string;
+    emailLabel: string;
     whatsappLabel: string;
     whatsappLinkText: string;
     addressLabel: string;
@@ -351,10 +357,14 @@ export type Dictionary = {
     detailsPlaceholder: string;
     dateLabel: string;
     dateOptional: string;
+    sendMethodLabel: string;
+    submitWhatsapp: string;
+    submitEmail: string;
     submitButton: string;
     confirmationNote: string;
     openedNotice: string;
     openWhatsappFallback: string;
+    openEmailFallback: string;
     errors: {
       nameRequired: string;
       serviceRequired: string;

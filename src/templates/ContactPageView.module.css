@@ -159,6 +159,12 @@
   box-shadow: var(--shadow-sm);
 }
 
+@media (max-width: 480px) {
+  .formCard {
+    padding: var(--space-4);
+  }
+}
+
 @media (min-width: 768px) {
   .formCard {
     padding: var(--space-8);
@@ -192,4 +198,11 @@
 .formSubtitle {
   font-size: 0.98rem;
   color: var(--color-text-secondary);
+}
+
+@media (max-width: 480px) {
+  .formSubtitle {
+    font-size: 0.93rem;
+    line-height: 1.5;
+  }
 }

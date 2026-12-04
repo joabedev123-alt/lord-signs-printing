@@ -40,3 +40,17 @@ export function buildDefaultWhatsappUrl(locale: Locale): string {
   const dict = getDictionary(locale);
   return buildWhatsappUrl(dict.whatsapp.defaultGreeting);
 }
+
+export function buildQuoteEmailUrl(
+  locale: Locale,
+  input: QuoteMessageInput,
+): string {
+  const dict = getDictionary(locale);
+  const body = buildQuoteWhatsappMessage(locale, input);
+  const subject = `${dict.whatsapp.quoteIntro} — ${input.serviceLabel.trim()}`;
+  const params = new URLSearchParams({
+    subject,
+    body,
+  });
+  return `${SITE_CONFIG.email.href}?${params.toString()}`;
+}

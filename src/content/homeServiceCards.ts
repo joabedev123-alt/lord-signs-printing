@@ -106,7 +106,7 @@ export const HOME_SERVICE_CARDS: HomeServiceCard[] = [
   },
   {
     id: "advertising-products",
-    serviceSlug: "custom-apparel",
+    serviceSlug: "promotional",
     image: {
       src: "/images/services/title-cards/advertising-products.jpg",
       alt: "Advertising Products showcase with branded bags, mugs, pens, and promo items",

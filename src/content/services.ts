@@ -5,6 +5,7 @@ export const SERVICE_SLUGS = [
   "fast-copy-print",
   "signs",
   "custom-apparel",
+  "promotional",
   "vehicle-graphics",
   "graphic-design",
 ] as const;
@@ -324,7 +325,7 @@ heroImage: {
   width: 1465,
   height: 1073,
 },
-        galleryImages: [
+    galleryImages: [
       {
         src: "/images/services/fast-copy-print/fast-copy-gallery-1.jpg",
         alt: "Printed menu board",
@@ -360,7 +361,6 @@ heroImage: {
         height: 1084,
         caption: "Brochures",
       },
-    
       {
         src: "/images/services/fast-copy-print/fast-copy-gallery-6.jpg",
         alt: "Printed menu board",
@@ -395,6 +395,13 @@ heroImage: {
         width: 1086,
         height: 1448,
         caption: "Note pads",
+      },
+      {
+        src: "/images/services/fast-copy-print/fast-copy-gallery-11.jpg",
+        alt: "Branded uniform combo for fast printing and apparel showcase",
+        width: 1319,
+        height: 1192,
+        caption: "Uniform combo",
       },
     ],
     content: {
@@ -703,7 +710,7 @@ heroImage: {
     slug: "custom-apparel",
     icon: "bi-tag",
     accentColor: "pink",
-    relatedSlugs: ["graphic-design", "printing"],
+    relatedSlugs: ["promotional", "graphic-design", "printing"],
 cardImage: {
   src: "/images/services/title-cards/custom-apparel.jpg",
   alt: "Custom Apparel showcase with uniforms, caps, hoodies, and branded shirts",
@@ -1070,10 +1077,149 @@ heroImage: {
     },
   },
   {
+    slug: "promotional",
+    icon: "bi-gift",
+    accentColor: "pink",
+    relatedSlugs: ["custom-apparel", "printing", "graphic-design"],
+    cardImage: {
+      src: "/images/services/title-cards/advertising-products.jpg",
+      alt: "Advertising Products showcase with branded bags, mugs, pens, and promo items",
+      width: 1492,
+      height: 1054,
+    },
+    heroImage: {
+      src: "/images/services/title-cards/advertising-products.jpg",
+      alt: "Advertising Products showcase with branded bags, mugs, pens, and promo items",
+      width: 1492,
+      height: 1054,
+    },
+    galleryImages: [
+      {
+        src: "/images/services/custom-apparel/apparel-gallery-5.jpg",
+        alt: "Branded shopping bags",
+        width: 1200,
+        height: 1600,
+        caption: "Bags",
+      },
+      {
+        src: "/images/services/custom-apparel/apparel-gallery-12.jpg",
+        alt: "Branded shopping bags and giveaways",
+        width: 1200,
+        height: 1600,
+        caption: "Promotional giveaways",
+      },
+      {
+        src: "/images/services/custom-apparel/apparel-gallery-3.jpg",
+        alt: "Custom embroidered hats",
+        width: 1600,
+        height: 1200,
+        caption: "Caps",
+      },
+      {
+        src: "/images/services/custom-apparel/apparel-gallery-2.jpg",
+        alt: "Branded staff uniforms",
+        width: 1600,
+        height: 1200,
+        caption: "Uniforms",
+      },
+      {
+        src: "/images/services/custom-apparel/apparel-gallery-6.jpg",
+        alt: "Custom embroidered hats and promo wear",
+        width: 1600,
+        height: 1200,
+        caption: "Caps and hats",
+      },
+    ],
+    content: {
+      en: {
+        name: "Promotional",
+        shortDescription:
+          "Promo products that put your brand in their hands—bags, mugs, pens, and giveaways.",
+        pageHeadline: "Promotional Products in Newark, NJ",
+        intro:
+          "Promo products that put your brand in their hands. From bags and giveaways to caps, pens, mugs, and more, we help you create branded items for businesses, teams, and events.",
+        editorialTag: "Advertising Products",
+        editorialHighlights: [
+          "Bags and promotional giveaways",
+          "Caps, uniforms, pens and mugs",
+          "Brand-ready items for events and teams",
+        ],
+        productLines: [
+          "Bags",
+          "Promotional Giveaways",
+          "Uniforms",
+          "Caps",
+          "Pens",
+          "Mugs",
+          "Stainless Steel Bottles",
+          "Mouse Pads",
+          "And More",
+        ],
+        quoteChecklist: [
+          "Type of promotional product you need",
+          "Estimated quantity",
+          "Preferred colors or branding details",
+          "Whether you already have a logo ready",
+          "Desired deadline or event date",
+        ],
+        quoteNote:
+          "Planning apparel and promo products together? Mention both so we can quote everything in one request.",
+        ctaTitle: "Ready to Brand Your Promo Products?",
+        ctaDescription:
+          "Tell us what items you need and we’ll continue your quote on WhatsApp or email.",
+        ctaButton: "Request a Promotional Quote",
+        seoTitle: "Promotional Products in Newark, NJ | Lord Signs & Printing",
+        seoDescription:
+          "Branded promotional products in Newark, NJ—bags, mugs, pens, caps, giveaways, and more from Lord Signs & Printing.",
+      },
+      es: {
+        name: "Promocionales",
+        shortDescription:
+          "Productos promocionales que ponen tu marca en sus manos: bolsas, tazas, bolígrafos y regalos.",
+        pageHeadline: "Productos Promocionales en Newark, NJ",
+        intro:
+          "Productos promocionales que ponen tu marca en sus manos. Desde bolsas y regalos hasta gorras, bolígrafos, tazas y más para negocios, equipos y eventos.",
+        editorialTag: "Productos Publicitarios",
+        editorialHighlights: [
+          "Bolsas y regalos promocionales",
+          "Gorras, uniformes, bolígrafos y tazas",
+          "Artículos con marca para eventos y equipos",
+        ],
+        productLines: [
+          "Bolsas",
+          "Regalos promocionales",
+          "Uniformes",
+          "Gorras",
+          "Bolígrafos",
+          "Tazas",
+          "Botellas de acero inoxidable",
+          "Mouse pads",
+          "Y más",
+        ],
+        quoteChecklist: [
+          "Tipo de producto promocional que necesitas",
+          "Cantidad aproximada",
+          "Colores o detalles de marca preferidos",
+          "Si ya tienes logo listo",
+          "Fecha deseada o fecha del evento",
+        ],
+        quoteNote:
+          "¿También necesitas ropa personalizada? Menciónalo para cotizar todo junto.",
+        ctaTitle: "¿Listo para personalizar tus productos promocionales?",
+        ctaDescription:
+          "Cuéntanos qué artículos necesitas y continuamos tu cotización por WhatsApp o correo.",
+        ctaButton: "Solicitar Cotización de Promocionales",
+        seoTitle: "Productos Promocionales en Newark, NJ | Lord Signs & Printing",
+        seoDescription:
+          "Productos promocionales personalizados en Newark, NJ: bolsas, tazas, bolígrafos, gorras, regalos y más con Lord Signs & Printing.",
+      },
+    },
+  },
+  {
     slug: "graphic-design",
     icon: "bi-vector-pen",
     accentColor: "blue",
-    relatedSlugs: ["printing", "fast-copy-print", "signs", "custom-apparel"],
+    relatedSlugs: ["printing", "fast-copy-print", "signs", "custom-apparel", "promotional"],
 cardImage: {
   src: "/images/services/graphic-design/design-hero.jpg",
   alt: "Graphic design for print-ready cards",

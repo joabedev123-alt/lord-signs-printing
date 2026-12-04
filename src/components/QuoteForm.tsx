@@ -11,6 +11,7 @@ import {
   type ServiceSlug,
 } from "@/content/services";
 import {
+  buildQuoteEmailUrl,
   buildQuoteWhatsappMessage,
   buildWhatsappUrl,
 } from "@/lib/whatsapp";
@@ -27,6 +28,8 @@ interface FormErrors {
   details?: string;
 }
 
+type SendChannel = "whatsapp" | "email";
+
 export function QuoteForm({ locale, initialService = "" }: QuoteFormProps) {
   const dict = getDictionary(locale);
   const searchParams = useSearchParams();
@@ -37,8 +40,10 @@ export function QuoteForm({ locale, initialService = "" }: QuoteFormProps) {
   const [desiredDate, setDesiredDate] = useState("");
   const [errors, setErrors] = useState<FormErrors>({});
   const [submittedUrl, setSubmittedUrl] = useState<string | null>(null);
+  const [submittedChannel, setSubmittedChannel] = useState<SendChannel | null>(
+    null,
+  );
 
-  // Validate and apply ?service=... query param on client navigation as well
   useEffect(() => {
     const queryService = searchParams?.get("service") || "";
     if (isValidServiceSlug(queryService)) {
@@ -60,13 +65,13 @@ export function QuoteForm({ locale, initialService = "" }: QuoteFormProps) {
     return nextErrors;
   };
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
+  const sendQuote = (channel: SendChannel) => {
     const nextErrors = validate();
     setErrors(nextErrors);
 
     if (Object.keys(nextErrors).length > 0) {
       setSubmittedUrl(null);
+      setSubmittedChannel(null);
       const firstInvalidId = nextErrors.name
         ? "quote-name"
         : nextErrors.service
@@ -81,15 +86,26 @@ export function QuoteForm({ locale, initialService = "" }: QuoteFormProps) {
       ? selectedService.content[locale].name
       : service;
 
-    const message = buildQuoteWhatsappMessage(locale, {
+    const payload = {
       name,
       serviceLabel,
       details,
       desiredDate,
-    });
-    const url = buildWhatsappUrl(message);
+    };
+
+    const url =
+      channel === "whatsapp"
+        ? buildWhatsappUrl(buildQuoteWhatsappMessage(locale, payload))
+        : buildQuoteEmailUrl(locale, payload);
+
     setSubmittedUrl(url);
+    setSubmittedChannel(channel);
     window.open(url, "_blank", "noopener,noreferrer");
+  };
+
+  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    sendQuote("whatsapp");
   };
 
   const hasErrors = Object.keys(errors).length > 0;
@@ -233,13 +249,29 @@ export function QuoteForm({ locale, initialService = "" }: QuoteFormProps) {
         />
       </div>
 
-      <button
-        type="submit"
-        className={`btn btn-primary ${styles.submitBtn}`}
-      >
-        <i className="bi bi-whatsapp" aria-hidden="true" />
-        <span>{dict.contactPage.submitButton}</span>
-      </button>
+      <fieldset className={styles.sendMethod}>
+        <legend className={styles.sendMethodLabel}>
+          {dict.contactPage.sendMethodLabel}
+        </legend>
+        <div className={styles.sendActions}>
+          <button
+            type="button"
+            className={`btn btn-primary ${styles.submitBtn}`}
+            onClick={() => sendQuote("whatsapp")}
+          >
+            <i className="bi bi-whatsapp" aria-hidden="true" />
+            <span>{dict.contactPage.submitWhatsapp}</span>
+          </button>
+          <button
+            type="button"
+            className={`btn btn-navy ${styles.submitBtn}`}
+            onClick={() => sendQuote("email")}
+          >
+            <i className="bi bi-envelope-fill" aria-hidden="true" />
+            <span>{dict.contactPage.submitEmail}</span>
+          </button>
+        </div>
+      </fieldset>
 
       <p className={styles.helperNote}>{dict.contactPage.confirmationNote}</p>
 
@@ -252,8 +284,19 @@ export function QuoteForm({ locale, initialService = "" }: QuoteFormProps) {
             rel="noopener noreferrer"
             className="btn btn-navy btn-sm"
           >
-            <i className="bi bi-whatsapp" aria-hidden="true" />
-            <span>{dict.contactPage.openWhatsappFallback}</span>
+            <i
+              className={`bi ${
+                submittedChannel === "email"
+                  ? "bi-envelope-fill"
+                  : "bi-whatsapp"
+              }`}
+              aria-hidden="true"
+            />
+            <span>
+              {submittedChannel === "email"
+                ? dict.contactPage.openEmailFallback
+                : dict.contactPage.openWhatsappFallback}
+            </span>
           </a>
         </div>
       )}

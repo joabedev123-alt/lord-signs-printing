@@ -84,6 +84,23 @@ export function ContactPageView({
 
                 <li className={styles.infoItem}>
                   <span className={styles.infoIcon} aria-hidden="true">
+                    <i className="bi bi-envelope-fill" />
+                  </span>
+                  <div className={styles.infoText}>
+                    <span className={styles.infoLabel}>
+                      {dict.contactPage.emailLabel}
+                    </span>
+                    <a
+                      href={SITE_CONFIG.email.href}
+                      className={styles.infoValueLink}
+                    >
+                      {SITE_CONFIG.email.display}
+                    </a>
+                  </div>
+                </li>
+
+                <li className={styles.infoItem}>
+                  <span className={styles.infoIcon} aria-hidden="true">
                     <i className="bi bi-geo-alt-fill" />
                   </span>
                   <div className={styles.infoText}>
