@@ -105,8 +105,15 @@ ol {
   width: 100%;
   max-width: var(--container-max);
   margin-inline: auto;
-  padding-inline: max(var(--space-4), env(safe-area-inset-left));
-  padding-right: max(var(--space-4), env(safe-area-inset-right));
+  padding-inline: max(var(--space-3), env(safe-area-inset-left));
+  padding-right: max(var(--space-3), env(safe-area-inset-right));
+}
+
+@media (min-width: 360px) {
+  .container {
+    padding-inline: max(var(--space-4), env(safe-area-inset-left));
+    padding-right: max(var(--space-4), env(safe-area-inset-right));
+  }
 }
 
 @media (min-width: 480px) {

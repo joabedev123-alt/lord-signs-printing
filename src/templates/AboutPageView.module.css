@@ -240,4 +240,11 @@
   flex-wrap: wrap;
   gap: var(--space-3);
   margin-top: var(--space-2);
+  width: 100%;
+}
+
+@media (max-width: 480px) {
+  .shopActions a {
+    flex: 1 1 100%;
+  }
 }
