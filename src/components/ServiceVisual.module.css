@@ -7,13 +7,8 @@
 }
 
 .cardFrame {
-  aspect-ratio: 4 / 3;
-}
-
-@media (min-width: 640px) {
-  .cardFrame {
-    aspect-ratio: 16 / 10;
-  }
+  /* Match titled marketing cards (~3:2) so full artwork + title stay visible */
+  aspect-ratio: 3 / 2;
 }
 
 .heroFrame {
@@ -31,9 +26,8 @@
 }
 
 .photo {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
 }
 
 .typoFrame {

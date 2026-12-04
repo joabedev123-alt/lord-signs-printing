@@ -35,12 +35,6 @@ export const enDictionary = {
     servicesTitle: "What Can We Create for You?",
     servicesSubtitle:
       "Six core categories built to help businesses, teams, and individuals stand out in Newark and beyond.",
-    spotlightEyebrow: "Vehicle Graphics Spotlight",
-    spotlightTitle: "Magnet Signs & Truck Door Signs",
-    spotlightBody:
-      "Need flexible branding or high-impact door lettering? We specialize in magnet signs and truck door signs that keep your business visible on the road.",
-    spotlightPrimary: "Get a Vehicle Graphics Quote",
-    spotlightSecondary: "See Vehicle Graphics",
     exploreService: "Learn More",
     workEyebrow: "Featured Work",
     workTitle: "See What We’ve Made",
@@ -255,11 +249,6 @@ export type Dictionary = {
     servicesEyebrow: string;
     servicesTitle: string;
     servicesSubtitle: string;
-    spotlightEyebrow: string;
-    spotlightTitle: string;
-    spotlightBody: string;
-    spotlightPrimary: string;
-    spotlightSecondary: string;
     exploreService: string;
     workEyebrow: string;
     workTitle: string;

@@ -103,8 +103,7 @@ export function PortfolioGallery({ locale, items }: PortfolioGalleryProps) {
                 <Image
                   src={item.image.src}
                   alt={itemContent.alt}
-                  width={item.image.width}
-                  height={item.image.height}
+                  fill
                   loading="lazy"
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 380px"
                   className={styles.image}

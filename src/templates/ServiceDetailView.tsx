@@ -119,15 +119,16 @@ export function ServiceDetailView({ locale, service }: ServiceDetailViewProps) {
             <div className={styles.galleryGrid}>
               {(service.galleryImages || []).map((img) => (
                 <figure key={img.src} className={styles.galleryCard}>
-                  <Image
-                    src={img.src}
-                    alt={img.alt}
-                    width={img.width}
-                    height={img.height}
-                    loading="lazy"
-                    sizes="(max-width: 768px) 100vw, 400px"
-                    className={styles.galleryImg}
-                  />
+                  <div className={styles.galleryImgWrap}>
+                    <Image
+                      src={img.src}
+                      alt={img.alt}
+                      fill
+                      loading="lazy"
+                      sizes="(max-width: 768px) 100vw, 400px"
+                      className={styles.galleryImg}
+                    />
+                  </div>
                   {img.caption && (
                     <figcaption className={styles.galleryCaption}>
                       {img.caption}
@@ -137,15 +138,16 @@ export function ServiceDetailView({ locale, service }: ServiceDetailViewProps) {
               ))}
               {servicePortfolio.map((item) => (
                 <figure key={item.id} className={styles.galleryCard}>
-                  <Image
-                    src={item.image.src}
-                    alt={item.content[locale].alt}
-                    width={item.image.width}
-                    height={item.image.height}
-                    loading="lazy"
-                    sizes="(max-width: 768px) 100vw, 400px"
-                    className={styles.galleryImg}
-                  />
+                  <div className={styles.galleryImgWrap}>
+                    <Image
+                      src={item.image.src}
+                      alt={item.content[locale].alt}
+                      fill
+                      loading="lazy"
+                      sizes="(max-width: 768px) 100vw, 400px"
+                      className={styles.galleryImg}
+                    />
+                  </div>
                   <figcaption className={styles.galleryCaption}>
                     <strong>{item.content[locale].title}</strong>
                     {item.content[locale].caption && (

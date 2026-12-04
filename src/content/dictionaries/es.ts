@@ -37,12 +37,6 @@ export const esDictionary: Dictionary = {
     servicesTitle: "¿Qué Podemos Crear para Ti?",
     servicesSubtitle:
       "Seis categorías principales para ayudar a negocios, equipos y personas a destacar en Newark.",
-    spotlightEyebrow: "Destacado de Rotulación Vehicular",
-    spotlightTitle: "Magnet Signs y Truck Door Signs",
-    spotlightBody:
-      "¿Necesitas branding flexible o lettering de alto impacto en puertas? Especialistas en magnet signs y truck door signs para mantener tu negocio visible en la carretera.",
-    spotlightPrimary: "Cotizar Rotulación Vehicular",
-    spotlightSecondary: "Ver Rotulación Vehicular",
     exploreService: "Ver Detalles",
     workEyebrow: "Trabajos Destacados",
     workTitle: "Mira lo Que Hemos Hecho",

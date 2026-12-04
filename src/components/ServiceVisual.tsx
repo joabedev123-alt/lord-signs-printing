@@ -29,8 +29,7 @@ export function ServiceVisual({
         <Image
           src={asset.src}
           alt={asset.alt}
-          width={asset.width}
-          height={asset.height}
+          fill
           priority={priority}
           loading={priority ? undefined : "lazy"}
           sizes={

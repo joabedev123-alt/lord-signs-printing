@@ -32,7 +32,9 @@ export function ServiceCard({
             <span className={styles.iconCircle} aria-hidden="true">
               <i className={`bi ${service.icon}`} />
             </span>
-            <h3 className={styles.title}>{content.name}</h3>
+            <h3 className={styles.title}>
+              {content.cardTitle ?? content.name}
+            </h3>
           </div>
           <p className={styles.description}>{content.shortDescription}</p>
           <span className={styles.action}>

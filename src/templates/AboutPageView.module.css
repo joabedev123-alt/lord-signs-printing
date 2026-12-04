@@ -172,11 +172,15 @@
   box-shadow: var(--shadow-sm);
 }
 
+.flyerImgWrap {
+  position: relative;
+  aspect-ratio: 1600 / 1114;
+  background-color: var(--color-navy);
+}
+
 .flyerImg {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1672 / 941;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
 }
 
 .flyerCaption {

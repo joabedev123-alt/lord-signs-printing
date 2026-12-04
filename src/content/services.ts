@@ -21,6 +21,8 @@ export interface MediaAsset {
 
 export interface ServiceLocaleContent {
   name: string;
+  /** Title shown on home service cards (from Fotos Titulos). Falls back to name. */
+  cardTitle?: string;
   shortDescription: string;
   pageHeadline: string;
   intro: string;
@@ -55,10 +57,10 @@ export const SERVICES: ServiceDefinition[] = [
     accentColor: "blue",
     relatedSlugs: ["fast-copy-print", "graphic-design", "signs"],
 cardImage: {
-  src: "/images/services/printing/printing-card.jpg",
-  alt: "Custom business cards printed by Lord Signs & Printing",
-  width: 1448,
-  height: 1086,
+  src: "/images/services/title-cards/marketing-products.jpg",
+  alt: "Marketing Products showcase with business cards, flyers, folders, and print materials",
+  width: 1558,
+  height: 1009,
 },
 heroImage: {
   src: "/images/services/printing/printing-hero.jpg",
@@ -120,6 +122,7 @@ heroImage: {
     content: {
       en: {
         name: "Printing",
+        cardTitle: "Marketing Products",
         shortDescription:
           "Marketing materials that make a strong first impression—business cards, flyers, magnets, folders, and more.",
         pageHeadline: "Marketing Material Printing in Newark, NJ",
@@ -164,6 +167,7 @@ heroImage: {
       },
       es: {
         name: "Impresión",
+        cardTitle: "Productos de Marketing",
         shortDescription:
           "Materiales de marketing que causan una gran primera impresión: tarjetas, flyers, imanes, carpetas y más.",
         pageHeadline: "Impresión de Materiales de Marketing en Newark, NJ",
@@ -214,8 +218,8 @@ heroImage: {
     accentColor: "yellow",
     relatedSlugs: ["printing", "graphic-design"],
 cardImage: {
-  src: "/images/services/fast-copy-print/fast-copy-card.jpg",
-  alt: "Fast printing and finishing showcase with plans, copies, binding, and laminating",
+  src: "/images/services/title-cards/fast-printing-finishing.jpg",
+  alt: "Fast Printing & Finishing showcase with plans, copies, binding, and laminating",
   width: 1492,
   height: 1054,
 },
@@ -258,6 +262,7 @@ heroImage: {
     content: {
       en: {
         name: "Fast Copy & Print",
+        cardTitle: "Fast Printing & Finishing",
         shortDescription:
           "Quick copy and print services for plans, documents, club flyers, binding, lamination, and everyday finishing.",
         pageHeadline: "Fast Copy & Print Services in Newark, NJ",
@@ -297,6 +302,7 @@ heroImage: {
       },
       es: {
         name: "Copia e Impresión Rápida",
+        cardTitle: "Impresión y Acabado Rápido",
         shortDescription:
           "Servicios rápidos de copia e impresión para planos, documentos, flyers, encuadernación, plastificación y acabados.",
         pageHeadline: "Copia e Impresión Rápida en Newark, NJ",
@@ -342,8 +348,8 @@ heroImage: {
     accentColor: "lime",
     relatedSlugs: ["vehicle-graphics", "graphic-design"],
 cardImage: {
-  src: "/images/services/signs/signs-card.jpg",
-  alt: "Large graphics showcase with banners, flags, sidewalk signs, and rigid signs",
+  src: "/images/services/title-cards/large-format-signs.jpg",
+  alt: "Large Format & Signs showcase with banners, flags, sidewalk signs, and rigid signs",
   width: 1557,
   height: 1010,
 },
@@ -393,6 +399,7 @@ heroImage: {
     content: {
       en: {
         name: "Signs",
+        cardTitle: "Large Format & Signs",
         shortDescription:
           "Large graphics that get you noticed—banners, wall graphics, yard signs, flags, rigid signs, and more.",
         pageHeadline: "Large Graphics & Custom Signs in Newark, NJ",
@@ -436,6 +443,7 @@ heroImage: {
       },
       es: {
         name: "Letreros",
+        cardTitle: "Gran Formato y Letreros",
         shortDescription:
           "Gráficos grandes para destacar: banners, wall graphics, yard signs, banderas, letreros rígidos y más.",
         pageHeadline: "Gráficos Grandes y Letreros en Newark, NJ",
@@ -485,8 +493,8 @@ heroImage: {
     accentColor: "pink",
     relatedSlugs: ["graphic-design", "printing"],
 cardImage: {
-  src: "/images/services/custom-apparel/apparel-card.jpg",
-  alt: "Custom branded apparel including uniforms, caps, hoodies, and shirts",
+  src: "/images/services/title-cards/custom-apparel.jpg",
+  alt: "Custom Apparel showcase with uniforms, caps, hoodies, and branded shirts",
   width: 1492,
   height: 1054,
 },
@@ -522,6 +530,7 @@ heroImage: {
     content: {
       en: {
         name: "Custom Apparel",
+        cardTitle: "Custom Apparel",
         shortDescription:
           "Put your brand on custom apparel and promotional products for your business, team, or next event.",
         pageHeadline: "Custom Branded Apparel in Newark, NJ",
@@ -563,6 +572,7 @@ heroImage: {
       },
       es: {
         name: "Ropa Personalizada",
+        cardTitle: "Ropa Personalizada",
         shortDescription:
           "Lleva tu marca en ropa personalizada y productos promocionales para tu negocio, equipo o próximo evento.",
         pageHeadline: "Ropa Personalizada en Newark, NJ",
@@ -610,8 +620,8 @@ heroImage: {
     accentColor: "yellow",
     relatedSlugs: ["signs", "graphic-design"],
 cardImage: {
-  src: "/images/services/vehicle-graphics/vehicle-card.jpg",
-  alt: "Vehicle signs showcase with five branded commercial vehicles",
+  src: "/images/services/title-cards/vehicle-signs.jpg",
+  alt: "Vehicle Signs showcase with five branded commercial vehicles",
   width: 1493,
   height: 1054,
 },
@@ -654,6 +664,7 @@ heroImage: {
     content: {
       en: {
         name: "Vehicle Graphics",
+        cardTitle: "Vehicle Signs",
         shortDescription:
           "Take your brand on the road with vehicle graphics, magnet signs, and truck door signs.",
         pageHeadline: "Custom Vehicle Graphics in Newark, NJ",
@@ -691,6 +702,7 @@ heroImage: {
       },
       es: {
         name: "Rotulación Vehicular",
+        cardTitle: "Señalización Vehicular",
         shortDescription:
           "Lleva tu marca a todas partes con rotulación vehicular, magnet signs y letreros para puertas de camión.",
         pageHeadline: "Rotulación Vehicular en Newark, NJ",
@@ -734,10 +746,10 @@ heroImage: {
     accentColor: "blue",
     relatedSlugs: ["printing", "fast-copy-print", "signs", "custom-apparel"],
 cardImage: {
-  src: "/images/services/graphic-design/design-card.jpg",
-  alt: "Navy foil stationery and design-ready print materials",
-  width: 1448,
-  height: 1086,
+  src: "/images/services/title-cards/advertising-products.jpg",
+  alt: "Advertising Products showcase with branded bags, mugs, pens, and promo items",
+  width: 1492,
+  height: 1054,
 },
 heroImage: {
   src: "/images/services/graphic-design/design-hero.jpg",
@@ -778,6 +790,7 @@ heroImage: {
     content: {
       en: {
         name: "Graphic Design",
+        cardTitle: "Advertising Products",
         shortDescription:
           "Turn your ideas into artwork for print, signs, apparel, vehicle graphics, and more.",
         pageHeadline: "Graphic Design Services in Newark, NJ",
@@ -807,6 +820,7 @@ heroImage: {
       },
       es: {
         name: "Diseño Gráfico",
+        cardTitle: "Productos Publicitarios",
         shortDescription:
           "Convierte tus ideas en diseños listos para impresión, letreros, ropa personalizada y más.",
         pageHeadline: "Diseño Gráfico en Newark, NJ",

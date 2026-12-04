@@ -80,15 +80,16 @@ export function AboutPageView({ locale }: AboutPageViewProps) {
 
           <div className={styles.visualColumn}>
             <figure className={styles.flyerCard}>
-              <Image
-                src="/images/brand/lord-signs-flyer.jpg"
-                alt={dict.hero.promoAlt}
-                width={1600}
-                height={1114}
-                loading="lazy"
-                sizes="(max-width: 960px) 100vw, 540px"
-                className={styles.flyerImg}
-              />
+              <div className={styles.flyerImgWrap}>
+                <Image
+                  src="/images/brand/lord-signs-flyer.jpg"
+                  alt={dict.hero.promoAlt}
+                  fill
+                  loading="lazy"
+                  sizes="(max-width: 960px) 100vw, 540px"
+                  className={styles.flyerImg}
+                />
+              </div>
               <figcaption className={styles.flyerCaption}>
                 {dict.aboutPage.flyerCaption}
               </figcaption>
