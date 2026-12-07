@@ -145,12 +145,7 @@ export function Header({ locale }: HeaderProps) {
             {dict.nav.home}
           </Link>
 
-          <div
-            ref={dropdownRef}
-            className={styles.dropdownWrapper}
-            onMouseEnter={() => setDesktopServicesOpen(true)}
-            onMouseLeave={() => setDesktopServicesOpen(false)}
-          >
+          <div ref={dropdownRef} className={styles.dropdownWrapper}>
             <button
               type="button"
               className={`${styles.navLink} ${styles.dropdownTrigger} ${

@@ -153,6 +153,12 @@ export function Footer({ locale }: FooterProps) {
               </a>
             </li>
             <li className={styles.contactItem}>
+              <i className="bi bi-envelope-fill" aria-hidden="true" />
+              <a href={SITE_CONFIG.email.href} className={styles.link}>
+                {SITE_CONFIG.email.display}
+              </a>
+            </li>
+            <li className={styles.contactItem}>
               <i className="bi bi-whatsapp" aria-hidden="true" />
               <a
                 href={buildDefaultWhatsappUrl(locale)}

@@ -283,3 +283,20 @@
 .creditLink:hover {
   color: var(--color-lime);
 }
+
+/* Mobile: comfortable tap targets and long-text wrapping */
+@media (max-width: 767px) {
+  .link {
+    display: inline-block;
+    padding-block: 0.3rem;
+  }
+
+  .contactItem {
+    align-items: flex-start;
+  }
+
+  .contactList a,
+  .contactList span {
+    overflow-wrap: anywhere;
+  }
+}
